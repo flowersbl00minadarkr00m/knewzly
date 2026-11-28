@@ -1,7 +1,29 @@
 {
-  "lastUpdated": "2026-11-27T15:59:47.368Z",
+  "lastUpdated": "2026-11-28T23:16:05.734Z",
   "freshnessState": "fresh",
   "stories": [
+    {
+      "id": "content_6b084504a43a39655071b43b",
+      "category": "models",
+      "headline": "What To Watch This Weekend: New Shows And Movies To Stream On Netflix, Hulu, Prime Video, Apple TV And More",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/sites/erikkain/2026/11/28/what-to-watch-this-weekend-new-shows-and-movies-to-stream-on-netflix-hulu-prime-video-apple-tv-and-more/",
+        "publishedDate": "2026-11-28"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "content_6b083bca2a30eb3108195d3f",
+      "category": "research",
+      "headline": "What Is ‘Duty Sex’? A Study Found These 4 Things Linked To It",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/sites/brucelee/2026/11/28/what-is-duty-sex-a-study-found-these-4-things-linked-to-it/",
+        "publishedDate": "2026-11-28"
+      },
+      "traceToAnchors": []
+    },
     {
       "id": "content_6b084fdd1349224112606c00",
       "category": "safety-governance",
@@ -64,17 +86,6 @@
       "source": {
         "name": "Hugging Face — Blog",
         "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-        "publishedDate": "2026-11-26"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "content_6b084504a43a39655071b43b",
-      "category": "models",
-      "headline": "What To Watch This Weekend: New Shows And Movies To Stream On Netflix, Hulu, Prime Video, Apple TV And More",
-      "source": {
-        "name": "Forbes — Innovation",
-        "url": "https://www.forbes.com/sites/erikkain/2026/11/26/what-to-watch-this-weekend-new-shows-and-movies-to-stream-on-netflix-hulu-prime-video-apple-tv-and-more/",
         "publishedDate": "2026-11-26"
       },
       "traceToAnchors": []
@@ -647,17 +658,6 @@
       "source": {
         "name": "Forbes — Innovation",
         "url": "https://www.forbes.com/sites/johnwerner/2026/11/18/tools-and-weapons-brad-smiths-book-informs-data-center-policy/",
-        "publishedDate": "2026-11-18"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://developer.nvidia.com/blog/?p=125268",
-      "category": "research",
-      "headline": "Build Training-Ready Physical AI Datasets with Two Prompts in NVIDIA Cosmos",
-      "source": {
-        "name": "NVIDIA — Technical Blog",
-        "url": "https://developer.nvidia.com/blog/build-training-ready-physical-ai-datasets-with-two-prompts-in-nvidia-cosmos/",
         "publishedDate": "2026-11-18"
       },
       "traceToAnchors": []

@@ -1,7 +1,18 @@
 {
-  "lastUpdated": "2026-11-28T23:16:05.734Z",
+  "lastUpdated": "2026-11-29T05:13:23.922Z",
   "freshnessState": "fresh",
   "stories": [
+    {
+      "id": "content_6aedb6c14dd753cc5b9e5b9f",
+      "category": "compute-energy",
+      "headline": "What Your C-Staff Should Know About The AI Data Center Debate",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/sites/nishatalagala/2026/11/28/what-your-c-staff-should-know-about-the-ai-data-center-debate/",
+        "publishedDate": "2026-11-29"
+      },
+      "traceToAnchors": []
+    },
     {
       "id": "content_6b084504a43a39655071b43b",
       "category": "models",
@@ -647,17 +658,6 @@
       "source": {
         "name": "Forbes — Innovation",
         "url": "https://www.forbes.com/sites/richardnieva/2026/11/18/google-and-amazon-will-own-more-anthropic-stock-than-all-cofounders-combined/",
-        "publishedDate": "2026-11-18"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "content_6afdf797d7182da5c3f1269d",
-      "category": "compute-energy",
-      "headline": "Tools And Weapon’s: Brad Smith’s Book Informs Data Center Policy",
-      "source": {
-        "name": "Forbes — Innovation",
-        "url": "https://www.forbes.com/sites/johnwerner/2026/11/18/tools-and-weapons-brad-smiths-book-informs-data-center-policy/",
         "publishedDate": "2026-11-18"
       },
       "traceToAnchors": []

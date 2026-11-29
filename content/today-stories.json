@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T14:55:46.818Z",
+  "lastUpdated": "2026-11-29T23:38:25.720Z",
   "freshnessState": "fresh",
   "stories": [
     {
@@ -9,6 +9,28 @@
       "source": {
         "name": "Forbes — Innovation",
         "url": "https://www.forbes.com/sites/nishatalagala/2026/11/28/what-your-c-staff-should-know-about-the-ai-data-center-debate/",
+        "publishedDate": "2026-11-29"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "content_6b0c51792b58eb2114076a41",
+      "category": "research",
+      "headline": "Everything Coming To Netflix In December 2026 — The Best New Movies And TV Shows From ‘Ray Gunn’ To ‘The Further Mis-Adventures Of Cliff Booth’",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/sites/erikkain/2026/11/29/netflix-december-2026-new-releases-what-to-watch/",
+        "publishedDate": "2026-11-29"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "content_6b0c5300a2cb785ccecd14e5",
+      "category": "models",
+      "headline": "Meta Muse’s Black Friday Test Shows AI Agents Need Retailer Approval",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/sites/maureenkerr/2026/11/29/meta-muses-black-friday-test-shows-ai-agents-need-retailer-approval/",
         "publishedDate": "2026-11-29"
       },
       "traceToAnchors": []
@@ -636,28 +658,6 @@
       "source": {
         "name": "Google DeepMind — Blog",
         "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-        "publishedDate": "2026-11-18"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "6afda8873124c57e8adc77a0",
-      "category": "research",
-      "headline": "Inside Nvidia’s First Post-Jensen All-Hands: Pay Raises and More Equity",
-      "source": {
-        "name": "Wired — Artificial Intelligence",
-        "url": "https://www.wired.com/story/inside-nvidias-first-all-hands-without-jensen-huang-as-ceo/",
-        "publishedDate": "2026-11-18"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "content_6afdb3cb13ebe86092dffc26",
-      "category": "models",
-      "headline": "Google And Amazon Will Own More Anthropic Stock Than All Cofounders Combined",
-      "source": {
-        "name": "Forbes — Innovation",
-        "url": "https://www.forbes.com/sites/richardnieva/2026/11/18/google-and-amazon-will-own-more-anthropic-stock-than-all-cofounders-combined/",
         "publishedDate": "2026-11-18"
       },
       "traceToAnchors": []

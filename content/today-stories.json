@@ -1,7 +1,18 @@
 {
-  "lastUpdated": "2026-11-29T23:38:25.720Z",
+  "lastUpdated": "2026-11-30T05:50:38.562Z",
   "freshnessState": "fresh",
   "stories": [
+    {
+      "id": "content_6b0d05a4a2cb785ccecd150a",
+      "category": "models",
+      "headline": "Google Forces AI Agents Onto MCP To Reach Gmail And Drive Data",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/sites/janakirammsv/2026/11/30/google-forces-ai-agents-onto-mcp-to-reach-gmail-and-drive-data/",
+        "publishedDate": "2026-11-30"
+      },
+      "traceToAnchors": []
+    },
     {
       "id": "content_6aedb6c14dd753cc5b9e5b9f",
       "category": "compute-energy",
@@ -647,17 +658,6 @@
       "source": {
         "name": "OpenAI — News",
         "url": "https://openai.com/index/managing-frontier-ai-risk",
-        "publishedDate": "2026-11-18"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-      "category": "models",
-      "headline": "Introducing Gemini 4 Neon",
-      "source": {
-        "name": "Google DeepMind — Blog",
-        "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
         "publishedDate": "2026-11-18"
       },
       "traceToAnchors": []

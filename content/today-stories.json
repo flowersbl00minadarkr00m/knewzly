@@ -1,7 +1,18 @@
 {
-  "lastUpdated": "2026-12-01T13:53:49.742Z",
+  "lastUpdated": "2026-12-02T14:48:26.301Z",
   "freshnessState": "fresh",
   "stories": [
+    {
+      "id": "https://tldr.tech/ai/2026-12-02",
+      "category": "safety-governance",
+      "headline": "Amazon Ergo 🏋️, Nemotron 4 ⚙️, state of post-training 🧠",
+      "source": {
+        "name": "TLDR AI",
+        "url": "https://tldr.tech/ai/2026-12-02",
+        "publishedDate": "2026-12-02"
+      },
+      "traceToAnchors": []
+    },
     {
       "id": "6ad2a2c6ed537a678394d002",
       "category": "research",
@@ -31,6 +42,116 @@
       "source": {
         "name": "Forbes — Innovation",
         "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/01/architecting-the-autonomous-enterprise-a-boardroom-guide-for-addressing-agentic-ai-risks/",
+        "publishedDate": "2026-12-01"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://www.technologyreview.com/?p=1148615",
+      "category": "ai-lifecycle",
+      "headline": "Building the next cognitive network",
+      "source": {
+        "name": "MIT Technology Review — Artificial Intelligence",
+        "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+        "publishedDate": "2026-12-01"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://news.microsoft.com/source/?p=26622",
+      "category": "ai-lifecycle",
+      "headline": "Designing tomorrow’s airport journeys with the help of Microsoft Copilot",
+      "source": {
+        "name": "Microsoft — AI news",
+        "url": "https://news.microsoft.com/source/emea/features/designing-tomorrows-airport-journeys-with-the-help-of-microsoft-copilot/",
+        "publishedDate": "2026-12-01"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "category": "research",
+      "headline": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "source": {
+        "name": "Google DeepMind — Blog",
+        "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+        "publishedDate": "2026-12-01"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://www.theverge.com/?p=1037317",
+      "category": "models",
+      "headline": "Muse Charm launches this week, and it’s going on sale today",
+      "source": {
+        "name": "The Verge — Artificial Intelligence",
+        "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+        "publishedDate": "2026-12-01"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "category": "models",
+      "headline": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "source": {
+        "name": "Hugging Face — Blog",
+        "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+        "publishedDate": "2026-12-01"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "category": "ai-lifecycle",
+      "headline": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "source": {
+        "name": "Hugging Face — Blog",
+        "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+        "publishedDate": "2026-12-01"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://developer.nvidia.com/blog/?p=125864",
+      "category": "ai-lifecycle",
+      "headline": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+      "source": {
+        "name": "NVIDIA — Technical Blog",
+        "url": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/",
+        "publishedDate": "2026-12-01"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://developer.nvidia.com/blog/?p=125916",
+      "category": "ai-lifecycle",
+      "headline": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
+      "source": {
+        "name": "NVIDIA — Technical Blog",
+        "url": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/",
+        "publishedDate": "2026-12-01"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://developer.nvidia.com/blog/?p=125809",
+      "category": "ai-lifecycle",
+      "headline": "NVIDIA Aerial Sense: Unlocking High-Fidelity Sensing in Cellular Networks",
+      "source": {
+        "name": "NVIDIA — Technical Blog",
+        "url": "https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks/",
+        "publishedDate": "2026-12-01"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://developer.nvidia.com/blog/?p=125878",
+      "category": "ai-lifecycle",
+      "headline": "Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture",
+      "source": {
+        "name": "NVIDIA — Technical Blog",
+        "url": "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/",
         "publishedDate": "2026-12-01"
       },
       "traceToAnchors": []
@@ -538,127 +659,6 @@
         "name": "Forbes — Innovation",
         "url": "https://www.forbes.com/sites/larsdaniel/2026/11/21/fbi-reportedly-hacked-again-apparent-breach-hits-ncic-crime-database/",
         "publishedDate": "2026-11-21"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://tldr.tech/ai/2026-11-20",
-      "category": "models",
-      "headline": "Gemini tool retrieval 🔧, Stripe evals methods 👨‍💻, agent swarms 🐝",
-      "source": {
-        "name": "TLDR AI",
-        "url": "https://tldr.tech/ai/2026-11-20",
-        "publishedDate": "2026-11-20"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://www.theneurondaily.com/p/meta-s-muse-ai-agent-reportedly-accessed-signal-messages",
-      "category": "models",
-      "headline": "😺 Meta's Muse AI Agent Reportedly Accessed Signal Messages",
-      "source": {
-        "name": "The Neuron",
-        "url": "https://www.theneurondaily.com/p/meta-s-muse-ai-agent-reportedly-accessed-signal-messages",
-        "publishedDate": "2026-11-20"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://huggingface.co/blog/harness-adapters-at-scale",
-      "category": "models",
-      "headline": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
-      "source": {
-        "name": "Hugging Face — Blog",
-        "url": "https://huggingface.co/blog/harness-adapters-at-scale",
-        "publishedDate": "2026-11-20"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://www.theverge.com/?p=1038892",
-      "category": "compute-energy",
-      "headline": "Trump threatens ‘tremendous tax’ for moving AI data centers outside the US",
-      "source": {
-        "name": "The Verge — Artificial Intelligence",
-        "url": "https://www.theverge.com/policy/1038892/trump-foreign-data-centers-tax",
-        "publishedDate": "2026-11-20"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://www.theverge.com/?p=1010051",
-      "category": "models",
-      "headline": "Anthropic mathematician claims to have solved prestigious Millennium Prize problem with Claude",
-      "source": {
-        "name": "The Verge — Artificial Intelligence",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1010051/anthropic-riemann-hypothesis-millennium-prize-problem",
-        "publishedDate": "2026-11-20"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "6b006eaa6873ef9746910ed7",
-      "category": "ai-lifecycle",
-      "headline": "Jensen Huang’s ‘Lying’ Alarmed Nvidia Board Ahead of His Resignation",
-      "source": {
-        "name": "Wired — Artificial Intelligence",
-        "url": "https://www.wired.com/story/jensen-huangs-lying-alarmed-nvidia-board-ahead-of-his-resignation/",
-        "publishedDate": "2026-11-20"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "content_6b00a6223e054c2b9988357b",
-      "category": "compute-energy",
-      "headline": "Clean, Green Data Centers? It Is Achievable",
-      "source": {
-        "name": "Forbes — Innovation",
-        "url": "https://www.forbes.com/sites/joemckendrick/2026/11/20/clean-green-data-centers-it-is-achievable/",
-        "publishedDate": "2026-11-20"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "content_6b00a1cfa3494083a8480797",
-      "category": "research",
-      "headline": "SpaceX Showed The Risk Of IPO Hype—Anthropic Could Be Next",
-      "source": {
-        "name": "Forbes — Innovation",
-        "url": "https://www.forbes.com/sites/eriksherman/2026/11/20/spacex-stock-fell-below-its-ipo-in-34-days-anthropics-could-today/",
-        "publishedDate": "2026-11-20"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://tldr.tech/ai/2026-11-19",
-      "category": "research",
-      "headline": "Gemini 4 Neon 🚀, Genie 4 worlds 🌍, AI designs chips 🔬",
-      "source": {
-        "name": "TLDR AI",
-        "url": "https://tldr.tech/ai/2026-11-19",
-        "publishedDate": "2026-11-19"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://www.theverge.com/?p=1038227",
-      "category": "models",
-      "headline": "Apple is hiring engineers to build its own AI agent",
-      "source": {
-        "name": "The Verge — Artificial Intelligence",
-        "url": "https://www.theverge.com/tech/1038227/apple-ai-agent-engineer-job-listing",
-        "publishedDate": "2026-11-19"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://www.theverge.com/?p=1038087",
-      "category": "models",
-      "headline": "Meta’s Muse Charm might cost $300",
-      "source": {
-        "name": "The Verge — Artificial Intelligence",
-        "url": "https://www.theverge.com/tech/1038087/meta-muse-charm-ai-price",
-        "publishedDate": "2026-11-19"
       },
       "traceToAnchors": []
     }

@@ -1,7 +1,29 @@
 {
-  "lastUpdated": "2026-12-03T19:14:53.591Z",
+  "lastUpdated": "2026-12-04T12:38:15.837Z",
   "freshnessState": "fresh",
   "stories": [
+    {
+      "id": "content_6b11a3d53afc2bae2c44ca39",
+      "category": "ai-lifecycle",
+      "headline": "​Beyond Automation: Rethinking The Economics Of The Agentic Enterprise",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/04/beyond-automation-rethinking-the-economics-of-the-agentic-enterprise/",
+        "publishedDate": "2026-12-04"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "content_6b11a33c983ac750aa0e783c",
+      "category": "ai-lifecycle",
+      "headline": "The Process Debt Bind: Why Automating Flawed Workflows Can Make Enterprise Problems Worse",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/04/the-process-debt-bind-why-automating-flawed-workflows-can-make-enterprise-problems-worse/",
+        "publishedDate": "2026-12-04"
+      },
+      "traceToAnchors": []
+    },
     {
       "id": "https://www.technologyreview.com/?p=1148908",
       "category": "ai-lifecycle",
@@ -636,28 +658,6 @@
       "source": {
         "name": "The Verge — Artificial Intelligence",
         "url": "https://www.theverge.com/science/1040497/ai-data-centers-electricity-un-climate-summit",
-        "publishedDate": "2026-11-23"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "content_6b03c4d7af77c73d44fb41e1",
-      "category": "safety-governance",
-      "headline": "Prevent AI Agents From Going Rogue By Sending Them To Human Psychologists For Needed Therapy",
-      "source": {
-        "name": "Forbes — Innovation",
-        "url": "https://www.forbes.com/sites/lanceeliot/2026/11/23/prevent-ai-agents-from-going-rogue-by-sending-them-to-human-psychologists-for-needed-therapy/",
-        "publishedDate": "2026-11-23"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://developer.nvidia.com/blog/?p=125662",
-      "category": "ai-lifecycle",
-      "headline": "Accelerating Direct Sparse Solvers for Computational Engineering with NVIDIA cuDSS 1.0",
-      "source": {
-        "name": "NVIDIA — Technical Blog",
-        "url": "https://developer.nvidia.com/blog/accelerating-direct-sparse-solvers-for-computational-engineering-with-nvidia-cudss-1-0/",
         "publishedDate": "2026-11-23"
       },
       "traceToAnchors": []

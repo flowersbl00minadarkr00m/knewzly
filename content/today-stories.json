@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T12:38:15.837Z",
+  "lastUpdated": "2026-12-05T00:33:02.323Z",
   "freshnessState": "fresh",
   "stories": [
     {
@@ -20,6 +20,39 @@
       "source": {
         "name": "Forbes — Innovation",
         "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/04/the-process-debt-bind-why-automating-flawed-workflows-can-make-enterprise-problems-worse/",
+        "publishedDate": "2026-12-04"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "content_6b131fcb2d608903453f23e3",
+      "category": "ai-lifecycle",
+      "headline": "Open-Weight Models From Amazon And Salesforce Challenge The Economics Of AI",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/sites/ronschmelzer/2026/12/04/open-weight-models-from-amazon-and-salesforce-challenge-the-economics-of-ai/",
+        "publishedDate": "2026-12-04"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://developer.nvidia.com/blog/?p=125118",
+      "category": "ai-lifecycle",
+      "headline": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+      "source": {
+        "name": "NVIDIA — Technical Blog",
+        "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
+        "publishedDate": "2026-12-04"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://developer.nvidia.com/blog/?p=126127",
+      "category": "compute-energy",
+      "headline": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
+      "source": {
+        "name": "NVIDIA — Technical Blog",
+        "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/",
         "publishedDate": "2026-12-04"
       },
       "traceToAnchors": []
@@ -625,39 +658,6 @@
       "source": {
         "name": "Forbes — Innovation",
         "url": "https://www.forbes.com/councils/forbestechcouncil/2026/11/23/engineering-trust-a-safe-path-to-agentic-ai-in-utility-contact-centers/",
-        "publishedDate": "2026-11-23"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://huggingface.co/blog/agentic-evals",
-      "category": "ai-lifecycle",
-      "headline": "How to build and maintain an agentic evaluation",
-      "source": {
-        "name": "Hugging Face — Blog",
-        "url": "https://huggingface.co/blog/agentic-evals",
-        "publishedDate": "2026-11-23"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://www.theverge.com/?p=1040652",
-      "category": "safety-governance",
-      "headline": "Trump engineered a risky comeback for Jensen Huang",
-      "source": {
-        "name": "The Verge — Artificial Intelligence",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1040652/jensen-huang-nvidia-trump-reinstated",
-        "publishedDate": "2026-11-23"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://www.theverge.com/?p=1040497",
-      "category": "compute-energy",
-      "headline": "AI data centers throw another wrench into chaotic UN climate talks",
-      "source": {
-        "name": "The Verge — Artificial Intelligence",
-        "url": "https://www.theverge.com/science/1040497/ai-data-centers-electricity-un-climate-summit",
         "publishedDate": "2026-11-23"
       },
       "traceToAnchors": []

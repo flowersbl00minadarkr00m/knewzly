@@ -1,7 +1,18 @@
 {
-  "lastUpdated": "2026-12-05T00:33:02.323Z",
+  "lastUpdated": "2026-12-05T15:05:36.842Z",
   "freshnessState": "fresh",
   "stories": [
+    {
+      "id": "content_6b1413a2814493f007e97115",
+      "category": "research",
+      "headline": "Apple Watch Series 12 (RED) Hands-On: Natural Titanium Case, Exclusive Band, And $699 Price",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/sites/davidphelan/2026/12/05/apple-watch-series-12-red-hands-on-natural-titanium-case-exclusive-band-and-699-price/",
+        "publishedDate": "2026-12-05"
+      },
+      "traceToAnchors": []
+    },
     {
       "id": "content_6b11a3d53afc2bae2c44ca39",
       "category": "ai-lifecycle",
@@ -647,17 +658,6 @@
       "source": {
         "name": "Forbes — Innovation",
         "url": "https://www.forbes.com/sites/ronschmelzer/2026/11/23/americas-power-grid-has-an-ai-problem-the-us-doe-has-a-plan/",
-        "publishedDate": "2026-11-23"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "content_6b0057c6c76d7138b0a7fdbd",
-      "category": "ai-lifecycle",
-      "headline": "Engineering Trust: A Safe Path To Agentic AI In Utility Contact Centers",
-      "source": {
-        "name": "Forbes — Innovation",
-        "url": "https://www.forbes.com/councils/forbestechcouncil/2026/11/23/engineering-trust-a-safe-path-to-agentic-ai-in-utility-contact-centers/",
         "publishedDate": "2026-11-23"
       },
       "traceToAnchors": []

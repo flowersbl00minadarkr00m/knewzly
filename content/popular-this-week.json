@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "methodologyVersion": "weekly-momentum-v1",
-  "windowStart": "2026-11-28T15:05:36.964Z",
-  "windowEnd": "2026-12-05T15:05:36.964Z",
-  "lastAttemptedAt": "2026-12-05T15:05:36.964Z",
-  "lastSuccessfulAt": "2026-12-05T15:05:36.964Z",
+  "windowStart": "2026-11-28T23:45:09.724Z",
+  "windowEnd": "2026-12-05T23:45:09.724Z",
+  "lastAttemptedAt": "2026-12-05T23:45:09.724Z",
+  "lastSuccessfulAt": "2026-12-05T23:45:09.724Z",
   "status": "partial",
   "providers": {
     "gdelt": {
@@ -12,7 +12,7 @@
     },
     "hackerNews": {
       "status": "ok",
-      "sampledAt": "2026-12-05T15:05:36.964Z",
+      "sampledAt": "2026-12-05T23:45:09.724Z",
       "itemCount": 200
     },
     "bluesky": {
@@ -28,7 +28,7 @@
       ],
       "category": "research",
       "publishedAt": "2026-12-05T00:00:00.000Z",
-      "momentumScore": 0.42266650228164826,
+      "momentumScore": 0.4079401417374306,
       "signals": {
         "coverage": {
           "state": "observed",
@@ -43,7 +43,7 @@
         },
         "recency": {
           "state": "observed",
-          "ageHours": 15.093601111111111
+          "ageHours": 23.75270111111111
         },
         "bluesky": {
           "state": "not_configured"
@@ -58,7 +58,7 @@
       ],
       "category": "ai-lifecycle",
       "publishedAt": "2026-12-04T00:00:00.000Z",
-      "momentumScore": 0.38185017575103597,
+      "momentumScore": 0.36712381520681836,
       "signals": {
         "coverage": {
           "state": "observed",
@@ -73,7 +73,7 @@
         },
         "recency": {
           "state": "observed",
-          "ageHours": 39.09360111111111
+          "ageHours": 47.75270111111111
         },
         "bluesky": {
           "state": "not_configured"
@@ -88,7 +88,7 @@
       ],
       "category": "ai-lifecycle",
       "publishedAt": "2026-12-04T00:00:00.000Z",
-      "momentumScore": 0.38185017575103597,
+      "momentumScore": 0.36712381520681836,
       "signals": {
         "coverage": {
           "state": "observed",
@@ -103,7 +103,7 @@
         },
         "recency": {
           "state": "observed",
-          "ageHours": 39.09360111111111
+          "ageHours": 47.75270111111111
         },
         "bluesky": {
           "state": "not_configured"
@@ -118,7 +118,7 @@
       ],
       "category": "ai-lifecycle",
       "publishedAt": "2026-12-04T00:00:00.000Z",
-      "momentumScore": 0.38185017575103597,
+      "momentumScore": 0.36712381520681836,
       "signals": {
         "coverage": {
           "state": "observed",
@@ -133,7 +133,7 @@
         },
         "recency": {
           "state": "observed",
-          "ageHours": 39.09360111111111
+          "ageHours": 47.75270111111111
         },
         "bluesky": {
           "state": "not_configured"
@@ -148,7 +148,7 @@
       ],
       "category": "ai-lifecycle",
       "publishedAt": "2026-12-04T00:00:00.000Z",
-      "momentumScore": 0.38185017575103597,
+      "momentumScore": 0.36712381520681836,
       "signals": {
         "coverage": {
           "state": "observed",
@@ -163,7 +163,7 @@
         },
         "recency": {
           "state": "observed",
-          "ageHours": 39.09360111111111
+          "ageHours": 47.75270111111111
         },
         "bluesky": {
           "state": "not_configured"
@@ -178,7 +178,7 @@
       ],
       "category": "compute-energy",
       "publishedAt": "2026-12-04T00:00:00.000Z",
-      "momentumScore": 0.38185017575103597,
+      "momentumScore": 0.36712381520681836,
       "signals": {
         "coverage": {
           "state": "observed",
@@ -193,7 +193,7 @@
         },
         "recency": {
           "state": "observed",
-          "ageHours": 39.09360111111111
+          "ageHours": 47.75270111111111
         },
         "bluesky": {
           "state": "not_configured"
@@ -208,7 +208,7 @@
       ],
       "category": "models",
       "publishedAt": "2026-12-03T00:00:00.000Z",
-      "momentumScore": 0.34103384922042373,
+      "momentumScore": 0.326307488676206,
       "signals": {
         "coverage": {
           "state": "observed",
@@ -223,7 +223,7 @@
         },
         "recency": {
           "state": "observed",
-          "ageHours": 63.09360111111111
+          "ageHours": 71.75270111111111
         },
         "bluesky": {
           "state": "not_configured"
@@ -238,7 +238,7 @@
       ],
       "category": "compute-energy",
       "publishedAt": "2026-12-03T00:00:00.000Z",
-      "momentumScore": 0.34103384922042373,
+      "momentumScore": 0.326307488676206,
       "signals": {
         "coverage": {
           "state": "observed",
@@ -253,7 +253,7 @@
         },
         "recency": {
           "state": "observed",
-          "ageHours": 63.09360111111111
+          "ageHours": 71.75270111111111
         },
         "bluesky": {
           "state": "not_configured"
@@ -268,7 +268,7 @@
       ],
       "category": "safety-governance",
       "publishedAt": "2026-12-02T00:00:00.000Z",
-      "momentumScore": 0.30021752268981144,
+      "momentumScore": 0.28549116214559384,
       "signals": {
         "coverage": {
           "state": "observed",
@@ -283,7 +283,7 @@
         },
         "recency": {
           "state": "observed",
-          "ageHours": 87.09360111111111
+          "ageHours": 95.75270111111111
         },
         "bluesky": {
           "state": "not_configured"
@@ -298,7 +298,7 @@
       ],
       "category": "research",
       "publishedAt": "2026-12-01T00:00:00.000Z",
-      "momentumScore": 0.25940119615919927,
+      "momentumScore": 0.24467483561498155,
       "signals": {
         "coverage": {
           "state": "observed",
@@ -313,7 +313,7 @@
         },
         "recency": {
           "state": "observed",
-          "ageHours": 111.09360111111111
+          "ageHours": 119.75270111111111
         },
         "bluesky": {
           "state": "not_configured"
@@ -328,7 +328,7 @@
       ],
       "category": "research",
       "publishedAt": "2026-12-01T00:00:00.000Z",
-      "momentumScore": 0.25940119615919927,
+      "momentumScore": 0.24467483561498155,
       "signals": {
         "coverage": {
           "state": "observed",
@@ -343,7 +343,7 @@
         },
         "recency": {
           "state": "observed",
-          "ageHours": 111.09360111111111
+          "ageHours": 119.75270111111111
         },
         "bluesky": {
           "state": "not_configured"
@@ -358,7 +358,7 @@
       ],
       "category": "models",
       "publishedAt": "2026-12-01T00:00:00.000Z",
-      "momentumScore": 0.25940119615919927,
+      "momentumScore": 0.24467483561498155,
       "signals": {
         "coverage": {
           "state": "observed",
@@ -373,7 +373,7 @@
         },
         "recency": {
           "state": "observed",
-          "ageHours": 111.09360111111111
+          "ageHours": 119.75270111111111
         },
         "bluesky": {
           "state": "not_configured"

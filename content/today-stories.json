@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T15:05:36.842Z",
+  "lastUpdated": "2026-12-06T05:29:21.915Z",
   "freshnessState": "fresh",
   "stories": [
     {
@@ -9,6 +9,17 @@
       "source": {
         "name": "Forbes — Innovation",
         "url": "https://www.forbes.com/sites/davidphelan/2026/12/05/apple-watch-series-12-red-hands-on-natural-titanium-case-exclusive-band-and-699-price/",
+        "publishedDate": "2026-12-05"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "content_6b1212982d608903453f2381",
+      "category": "models",
+      "headline": "What To Watch This Weekend: New Shows And Movies To Stream On Netflix, Hulu, Prime Video, Apple TV And More",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/sites/erikkain/2026/12/05/what-to-watch-this-weekend-new-shows-and-movies-to-stream-on-netflix-hulu-prime-video-apple-tv-and-more/",
         "publishedDate": "2026-12-05"
       },
       "traceToAnchors": []
@@ -647,17 +658,6 @@
       "source": {
         "name": "The Verge — Artificial Intelligence",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1039874/walmart-agent-gateway-meta-muse-black-friday",
-        "publishedDate": "2026-11-23"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "content_6b04616eeb734f39feb380db",
-      "category": "compute-energy",
-      "headline": "America's Power Grid Has An AI Problem. The U.S. DOE Has A Plan",
-      "source": {
-        "name": "Forbes — Innovation",
-        "url": "https://www.forbes.com/sites/ronschmelzer/2026/11/23/americas-power-grid-has-an-ai-problem-the-us-doe-has-a-plan/",
         "publishedDate": "2026-11-23"
       },
       "traceToAnchors": []

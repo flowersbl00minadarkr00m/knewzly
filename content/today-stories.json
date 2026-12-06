@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T15:05:35.017Z",
+  "lastUpdated": "2026-12-06T23:51:09.013Z",
   "freshnessState": "fresh",
   "stories": [
     {
@@ -9,6 +9,17 @@
       "source": {
         "name": "Forbes — Innovation",
         "url": "https://www.forbes.com/sites/kensilverstein/2026/12/06/china-has-put-the-metals-behind-ai-and-the-grid-on-a-60-day-leash/",
+        "publishedDate": "2026-12-06"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://www.theverge.com/?p=1051081",
+      "category": "models",
+      "headline": "Apple could build an App Store for AI agents",
+      "source": {
+        "name": "The Verge — Artificial Intelligence",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
         "publishedDate": "2026-12-06"
       },
       "traceToAnchors": []
@@ -647,17 +658,6 @@
       "source": {
         "name": "Forbes — Innovation",
         "url": "https://www.forbes.com/sites/jamiecartereurope/2026/11/22/new-planet-x-theory-suggests-something-big-is-hiding-beyond-neptune/",
-        "publishedDate": "2026-11-23"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-      "category": "models",
-      "headline": "Finding faster quantum algorithms with agents and formal verification",
-      "source": {
-        "name": "Google DeepMind — Blog",
-        "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
         "publishedDate": "2026-11-23"
       },
       "traceToAnchors": []

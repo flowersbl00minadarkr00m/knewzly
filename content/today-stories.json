@@ -1,7 +1,18 @@
 {
-  "lastUpdated": "2026-12-06T05:29:21.915Z",
+  "lastUpdated": "2026-12-06T15:05:35.017Z",
   "freshnessState": "fresh",
   "stories": [
+    {
+      "id": "content_6b131430814493f007e970da",
+      "category": "models",
+      "headline": "China Has Put The Metals Behind AI And The Grid On A 60-Day Leash",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/sites/kensilverstein/2026/12/06/china-has-put-the-metals-behind-ai-and-the-grid-on-a-60-day-leash/",
+        "publishedDate": "2026-12-06"
+      },
+      "traceToAnchors": []
+    },
     {
       "id": "content_6b1413a2814493f007e97115",
       "category": "research",
@@ -647,17 +658,6 @@
       "source": {
         "name": "Google DeepMind — Blog",
         "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-        "publishedDate": "2026-11-23"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://www.theverge.com/?p=1039874",
-      "category": "models",
-      "headline": "Meta Muse can do your Black Friday shopping at Walmart",
-      "source": {
-        "name": "The Verge — Artificial Intelligence",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1039874/walmart-agent-gateway-meta-muse-black-friday",
         "publishedDate": "2026-11-23"
       },
       "traceToAnchors": []

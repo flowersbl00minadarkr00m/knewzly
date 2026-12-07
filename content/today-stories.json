@@ -1,7 +1,51 @@
 {
-  "lastUpdated": "2026-12-07T05:52:10.772Z",
+  "lastUpdated": "2026-12-07T18:15:27.249Z",
   "freshnessState": "fresh",
   "stories": [
+    {
+      "id": "https://tldr.tech/ai/2026-12-07",
+      "category": "models",
+      "headline": "Gemini growth 📈, Anthropic OpenAI cryptography 🔒, harness bitter lesson 👨‍💻",
+      "source": {
+        "name": "TLDR AI",
+        "url": "https://tldr.tech/ai/2026-12-07",
+        "publishedDate": "2026-12-07"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://www.theneurondaily.com/p/deepmind-turned-28-000-papers-into-code",
+      "category": "research",
+      "headline": "😺 DeepMind turned 28,000 papers into code",
+      "source": {
+        "name": "The Neuron",
+        "url": "https://www.theneurondaily.com/p/deepmind-turned-28-000-papers-into-code",
+        "publishedDate": "2026-12-07"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "content_6b16e17e664e9eed9ad99de9",
+      "category": "research",
+      "headline": "Pico Space Pro May Be The Next Best Thing To A Meta Quest 4",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/sites/andrewwilliams/2026/12/07/pico-space-pro-may-be-the-next-best-thing-to-a-meta-quest-4/",
+        "publishedDate": "2026-12-07"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "content_6b0dec443f99e29654de867d",
+      "category": "ai-lifecycle",
+      "headline": "What Can A Hollywood Studio Teach Leaders About Agentic AI?",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/sites/amd/2026/12/07/what-can-a-hollywood-studio-teach-leaders-about-agentic-ai/",
+        "publishedDate": "2026-12-07"
+      },
+      "traceToAnchors": []
+    },
     {
       "id": "content_6b131430814493f007e970da",
       "category": "models",
@@ -615,50 +659,6 @@
         "name": "TLDR AI",
         "url": "https://tldr.tech/ai/2026-11-24",
         "publishedDate": "2026-11-24"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "category": "models",
-      "headline": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "source": {
-        "name": "OpenAI — News",
-        "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-        "publishedDate": "2026-11-24"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://www.theverge.com/?p=1041362",
-      "category": "research",
-      "headline": "Tidal will start banning AI-generated music next month",
-      "source": {
-        "name": "The Verge — Artificial Intelligence",
-        "url": "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban",
-        "publishedDate": "2026-11-24"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://developer.nvidia.com/blog/?p=125590",
-      "category": "ai-lifecycle",
-      "headline": "How to Run NVIDIA Cosmos 3 on Local AI Devices Using Hugging Face Diffusers",
-      "source": {
-        "name": "NVIDIA — Technical Blog",
-        "url": "https://developer.nvidia.com/blog/how-to-run-nvidia-cosmos-3-on-local-ai-devices-using-hugging-face-diffusers/",
-        "publishedDate": "2026-11-24"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "content_6b016c87af77c73d44fb419e",
-      "category": "research",
-      "headline": "New ‘Planet X’ Theory Suggests Something Big Is Hiding Beyond Neptune",
-      "source": {
-        "name": "Forbes — Innovation",
-        "url": "https://www.forbes.com/sites/jamiecartereurope/2026/11/22/new-planet-x-theory-suggests-something-big-is-hiding-beyond-neptune/",
-        "publishedDate": "2026-11-23"
       },
       "traceToAnchors": []
     }

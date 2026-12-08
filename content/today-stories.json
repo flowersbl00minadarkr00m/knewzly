@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T09:33:14.609Z",
+  "lastUpdated": "2026-12-08T22:58:24.303Z",
   "freshnessState": "fresh",
   "stories": [
     {
@@ -20,6 +20,83 @@
       "source": {
         "name": "Forbes — Innovation",
         "url": "https://www.forbes.com/sites/brianmazique/2026/12/07/wwes-next-premium-live-event-is-on-saturday-but-american-fans-will-need-an-alarm-clock-to-watch-it/",
+        "publishedDate": "2026-12-08"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://www.theverge.com/?p=1052360",
+      "category": "models",
+      "headline": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "source": {
+        "name": "The Verge — Artificial Intelligence",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+        "publishedDate": "2026-12-08"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://www.theverge.com/?p=1052003",
+      "category": "ai-lifecycle",
+      "headline": "Canva’s new AI agent can design across its entire platform",
+      "source": {
+        "name": "The Verge — Artificial Intelligence",
+        "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+        "publishedDate": "2026-12-08"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://www.theverge.com/?p=1051620",
+      "category": "models",
+      "headline": "Google’s Nano Banana 3 AI image generator can match your custom style",
+      "source": {
+        "name": "The Verge — Artificial Intelligence",
+        "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+        "publishedDate": "2026-12-08"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "6b16f79c657d4c5ba35b2781",
+      "category": "models",
+      "headline": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
+      "source": {
+        "name": "Wired — Artificial Intelligence",
+        "url": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
+        "publishedDate": "2026-12-08"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://huggingface.co/blog/allenai/specter3",
+      "category": "models",
+      "headline": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "source": {
+        "name": "Hugging Face — Blog",
+        "url": "https://huggingface.co/blog/allenai/specter3",
+        "publishedDate": "2026-12-08"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://developer.nvidia.com/blog/?p=126308",
+      "category": "compute-energy",
+      "headline": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
+      "source": {
+        "name": "NVIDIA — Technical Blog",
+        "url": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/",
+        "publishedDate": "2026-12-08"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://developer.nvidia.com/blog/?p=126332",
+      "category": "ai-lifecycle",
+      "headline": "Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell",
+      "source": {
+        "name": "NVIDIA — Technical Blog",
+        "url": "https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/",
         "publishedDate": "2026-12-08"
       },
       "traceToAnchors": []
@@ -582,83 +659,6 @@
         "name": "TLDR AI",
         "url": "https://tldr.tech/ai/2026-11-26",
         "publishedDate": "2026-11-26"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-      "category": "models",
-      "headline": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "source": {
-        "name": "Hugging Face — Blog",
-        "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-        "publishedDate": "2026-11-26"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-      "category": "models",
-      "headline": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-      "source": {
-        "name": "Hugging Face — Blog",
-        "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-        "publishedDate": "2026-11-26"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "content_6b05bad957076ba7b70b10af",
-      "category": "models",
-      "headline": "Tesla Grok Isn’t The Only Game In Town: Google Gemini On GM Vehicles Delivers",
-      "source": {
-        "name": "Forbes — Innovation",
-        "url": "https://www.forbes.com/sites/brookecrothers/2026/11/26/tesla-grok-isnt-the-only-game-in-town-google-gemini-on-gm-vehicles-delivers/",
-        "publishedDate": "2026-11-26"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "content_681bae34459bde3f934ed019",
-      "category": "research",
-      "headline": "Product Testing Could Be Your Next Side Hustle. Here’s How And Where To Start",
-      "source": {
-        "name": "Forbes — Innovation",
-        "url": "https://www.forbes.com/sites/kristenbousquet/article/how-to-become-a-product-tester/",
-        "publishedDate": "2026-11-25"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "content_6b05eb7fc3474fa26bfbeacc",
-      "category": "research",
-      "headline": "How Legacy Data Pipelines Become A Liability When AI Moves From Chat To Action",
-      "source": {
-        "name": "Forbes — Innovation",
-        "url": "https://www.forbes.com/councils/forbestechcouncil/2026/11/25/how-legacy-data-pipelines-become-a-liability-when-ai-moves-from-chat-to-action/",
-        "publishedDate": "2026-11-25"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "content_6b05e88236eae64528bf698b",
-      "category": "ai-lifecycle",
-      "headline": "The AI Infrastructure Bet That Smart Enterprises Are Making",
-      "source": {
-        "name": "Forbes — Innovation",
-        "url": "https://www.forbes.com/councils/forbestechcouncil/2026/11/25/the-ai-infrastructure-bet-that-smart-enterprises-are-making/",
-        "publishedDate": "2026-11-25"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://www.theverge.com/?p=1042221",
-      "category": "models",
-      "headline": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
-      "source": {
-        "name": "The Verge — Artificial Intelligence",
-        "url": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
-        "publishedDate": "2026-11-25"
       },
       "traceToAnchors": []
     }

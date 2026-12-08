@@ -1,7 +1,29 @@
 {
-  "lastUpdated": "2026-12-07T18:15:27.249Z",
+  "lastUpdated": "2026-12-08T09:33:14.609Z",
   "freshnessState": "fresh",
   "stories": [
+    {
+      "id": "content_6b11a852175989644ae28d22",
+      "category": "ai-lifecycle",
+      "headline": "2027 Tech Predictions: Welcome To The Age Of Agentic Governance",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/sites/delltechnologies/2026/12/08/2027-tech-predictions-welcome-to-the-age-of-agentic-governance/",
+        "publishedDate": "2026-12-08"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "content_6b172e8bc1c73be01d409492",
+      "category": "research",
+      "headline": "WWE's Next Premium Live Event Is On Saturday, But American Fans Will Need An Alarm Clock To Watch It",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/sites/brianmazique/2026/12/07/wwes-next-premium-live-event-is-on-saturday-but-american-fans-will-need-an-alarm-clock-to-watch-it/",
+        "publishedDate": "2026-12-08"
+      },
+      "traceToAnchors": []
+    },
     {
       "id": "https://tldr.tech/ai/2026-12-07",
       "category": "models",
@@ -42,6 +64,17 @@
       "source": {
         "name": "Forbes — Innovation",
         "url": "https://www.forbes.com/sites/amd/2026/12/07/what-can-a-hollywood-studio-teach-leaders-about-agentic-ai/",
+        "publishedDate": "2026-12-07"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://www.theverge.com/?p=1051371",
+      "category": "ai-lifecycle",
+      "headline": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "source": {
+        "name": "The Verge — Artificial Intelligence",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
         "publishedDate": "2026-12-07"
       },
       "traceToAnchors": []
@@ -626,39 +659,6 @@
         "name": "The Verge — Artificial Intelligence",
         "url": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
         "publishedDate": "2026-11-25"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://www.theverge.com/?p=1042278",
-      "category": "compute-energy",
-      "headline": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space",
-      "source": {
-        "name": "The Verge — Artificial Intelligence",
-        "url": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
-        "publishedDate": "2026-11-25"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "6b04860c53bb4d55d8bfbf94",
-      "category": "models",
-      "headline": "Anthropic Created a Honeypot to Lure AI Agents Into Misbehaving",
-      "source": {
-        "name": "Wired — Artificial Intelligence",
-        "url": "https://www.wired.com/story/ai-agents-can-get-honeypotted-too-aw/",
-        "publishedDate": "2026-11-24"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://tldr.tech/ai/2026-11-24",
-      "category": "safety-governance",
-      "headline": "GLM-5.4 loops 🔁, Claude Ship 🚢, OpenAI secures Linux 🔒",
-      "source": {
-        "name": "TLDR AI",
-        "url": "https://tldr.tech/ai/2026-11-24",
-        "publishedDate": "2026-11-24"
       },
       "traceToAnchors": []
     }

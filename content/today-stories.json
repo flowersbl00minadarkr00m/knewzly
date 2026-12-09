@@ -1,7 +1,18 @@
 {
-  "lastUpdated": "2026-12-08T22:58:24.303Z",
+  "lastUpdated": "2026-12-09T09:13:28.580Z",
   "freshnessState": "fresh",
   "stories": [
+    {
+      "id": "content_6b18ca61bd21de51c5a77426",
+      "category": "research",
+      "headline": "Charles Oliveira Is Defending A Belt At UFC 335 That Isn't A World Title, Against A Man Making His Lightweight Debut",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/sites/brianmazique/2026/12/08/charles-oliveira-is-defending-a-belt-at-ufc-335-that-isnt-a-world-title-against-a-man-making-his-lightweight-debut/",
+        "publishedDate": "2026-12-09"
+      },
+      "traceToAnchors": []
+    },
     {
       "id": "content_6b11a852175989644ae28d22",
       "category": "ai-lifecycle",
@@ -647,17 +658,6 @@
       "source": {
         "name": "Wired — Artificial Intelligence",
         "url": "https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/",
-        "publishedDate": "2026-11-26"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://tldr.tech/ai/2026-11-26",
-      "category": "ai-lifecycle",
-      "headline": "Opus 5.6 testing 🤖, OpenAI private Inference 🔒, Jev is probably Qwen 📝",
-      "source": {
-        "name": "TLDR AI",
-        "url": "https://tldr.tech/ai/2026-11-26",
         "publishedDate": "2026-11-26"
       },
       "traceToAnchors": []

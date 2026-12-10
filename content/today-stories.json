@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T09:13:28.580Z",
+  "lastUpdated": "2026-12-10T02:13:25.765Z",
   "freshnessState": "fresh",
   "stories": [
     {
@@ -9,6 +9,50 @@
       "source": {
         "name": "Forbes — Innovation",
         "url": "https://www.forbes.com/sites/brianmazique/2026/12/08/charles-oliveira-is-defending-a-belt-at-ufc-335-that-isnt-a-world-title-against-a-man-making-his-lightweight-debut/",
+        "publishedDate": "2026-12-09"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://www.theverge.com/?p=1053443",
+      "category": "safety-governance",
+      "headline": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "source": {
+        "name": "The Verge — Artificial Intelligence",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+        "publishedDate": "2026-12-09"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://www.theverge.com/?p=1052532",
+      "category": "models",
+      "headline": "Google is rolling out its Gemini AI agent for work",
+      "source": {
+        "name": "The Verge — Artificial Intelligence",
+        "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+        "publishedDate": "2026-12-09"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "category": "ai-lifecycle",
+      "headline": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "source": {
+        "name": "Hugging Face — Blog",
+        "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+        "publishedDate": "2026-12-09"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "category": "models",
+      "headline": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "source": {
+        "name": "Hugging Face — Blog",
+        "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
         "publishedDate": "2026-12-09"
       },
       "traceToAnchors": []
@@ -615,50 +659,6 @@
         "name": "Forbes — Innovation",
         "url": "https://www.forbes.com/sites/erikkain/2026/11/28/what-to-watch-this-weekend-new-shows-and-movies-to-stream-on-netflix-hulu-prime-video-apple-tv-and-more/",
         "publishedDate": "2026-11-28"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "content_6b083bca2a30eb3108195d3f",
-      "category": "research",
-      "headline": "What Is ‘Duty Sex’? A Study Found These 4 Things Linked To It",
-      "source": {
-        "name": "Forbes — Innovation",
-        "url": "https://www.forbes.com/sites/brucelee/2026/11/28/what-is-duty-sex-a-study-found-these-4-things-linked-to-it/",
-        "publishedDate": "2026-11-28"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "content_6b084fdd1349224112606c00",
-      "category": "safety-governance",
-      "headline": "AI Agents Will Take The Middleman's Chores, Not Its Risks",
-      "source": {
-        "name": "Forbes — Innovation",
-        "url": "https://www.forbes.com/sites/stephenwunker/2026/11/27/ai-agents-will-take-the-middlemans-chores-not-its-risks/",
-        "publishedDate": "2026-11-27"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "content_6b08c4cbc0fb9e0700f61604",
-      "category": "research",
-      "headline": "Todoist Data Breach: Hacker Stole Emails And Password Hashes From About 6% Of Users",
-      "source": {
-        "name": "Forbes — Innovation",
-        "url": "https://www.forbes.com/sites/larsdaniel/2026/11/27/todoist-data-breach-hacker-stole-emails-and-password-hashes-from-about-6-of-users/",
-        "publishedDate": "2026-11-27"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "6b07095da2c32fc4ddb30859",
-      "category": "ai-lifecycle",
-      "headline": "Meta Refused to Share Muse for Testing, UK Financial Watchdog Complains",
-      "source": {
-        "name": "Wired — Artificial Intelligence",
-        "url": "https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/",
-        "publishedDate": "2026-11-26"
       },
       "traceToAnchors": []
     }

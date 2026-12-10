@@ -1,7 +1,51 @@
 {
-  "lastUpdated": "2026-12-10T02:13:25.765Z",
+  "lastUpdated": "2026-12-10T21:52:41.498Z",
   "freshnessState": "fresh",
   "stories": [
+    {
+      "id": "https://www.theverge.com/?p=1053977",
+      "category": "models",
+      "headline": "Google’s new Gemini transcription models are built right into the app",
+      "source": {
+        "name": "The Verge — Artificial Intelligence",
+        "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+        "publishedDate": "2026-12-10"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://tldr.tech/ai/2026-12-10",
+      "category": "models",
+      "headline": "Claude Explore 🤖, Midjourney v9 🖼️, Gemini agents 🌐",
+      "source": {
+        "name": "TLDR AI",
+        "url": "https://tldr.tech/ai/2026-12-10",
+        "publishedDate": "2026-12-10"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "content_6b1b0d5bca1903c9bb2dcb7b",
+      "category": "ai-lifecycle",
+      "headline": "Synopsys Brings Agentic AI To The Physics Of Chip Manufacturing",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/sites/marcochiappetta/2026/12/10/synopsys-brings-agentic-ai-to-the-physics-of-chip-manufacturing/",
+        "publishedDate": "2026-12-10"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://huggingface.co/blog/phonon-15-languages",
+      "category": "research",
+      "headline": "Phonon TTS now speaks 15 languages",
+      "source": {
+        "name": "Hugging Face — Blog",
+        "url": "https://huggingface.co/blog/phonon-15-languages",
+        "publishedDate": "2026-12-10"
+      },
+      "traceToAnchors": []
+    },
     {
       "id": "content_6b18ca61bd21de51c5a77426",
       "category": "research",
@@ -615,50 +659,6 @@
         "name": "Hugging Face — Blog",
         "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
         "publishedDate": "2026-11-30"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "content_6aedb6c14dd753cc5b9e5b9f",
-      "category": "compute-energy",
-      "headline": "What Your C-Staff Should Know About The AI Data Center Debate",
-      "source": {
-        "name": "Forbes — Innovation",
-        "url": "https://www.forbes.com/sites/nishatalagala/2026/11/28/what-your-c-staff-should-know-about-the-ai-data-center-debate/",
-        "publishedDate": "2026-11-29"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "content_6b0c51792b58eb2114076a41",
-      "category": "research",
-      "headline": "Everything Coming To Netflix In December 2026 — The Best New Movies And TV Shows From ‘Ray Gunn’ To ‘The Further Mis-Adventures Of Cliff Booth’",
-      "source": {
-        "name": "Forbes — Innovation",
-        "url": "https://www.forbes.com/sites/erikkain/2026/11/29/netflix-december-2026-new-releases-what-to-watch/",
-        "publishedDate": "2026-11-29"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "content_6b0c5300a2cb785ccecd14e5",
-      "category": "models",
-      "headline": "Meta Muse’s Black Friday Test Shows AI Agents Need Retailer Approval",
-      "source": {
-        "name": "Forbes — Innovation",
-        "url": "https://www.forbes.com/sites/maureenkerr/2026/11/29/meta-muses-black-friday-test-shows-ai-agents-need-retailer-approval/",
-        "publishedDate": "2026-11-29"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "content_6b084504a43a39655071b43b",
-      "category": "models",
-      "headline": "What To Watch This Weekend: New Shows And Movies To Stream On Netflix, Hulu, Prime Video, Apple TV And More",
-      "source": {
-        "name": "Forbes — Innovation",
-        "url": "https://www.forbes.com/sites/erikkain/2026/11/28/what-to-watch-this-weekend-new-shows-and-movies-to-stream-on-netflix-hulu-prime-video-apple-tv-and-more/",
-        "publishedDate": "2026-11-28"
       },
       "traceToAnchors": []
     }

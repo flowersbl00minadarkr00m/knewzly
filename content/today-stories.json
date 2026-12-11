@@ -1,7 +1,84 @@
 {
-  "lastUpdated": "2026-12-10T21:52:41.498Z",
+  "lastUpdated": "2026-12-11T13:21:03.480Z",
   "freshnessState": "fresh",
   "stories": [
+    {
+      "id": "https://www.theverge.com/?p=1053803",
+      "category": "models",
+      "headline": "Meta’s Muse Charm is a little too cute",
+      "source": {
+        "name": "The Verge — Artificial Intelligence",
+        "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+        "publishedDate": "2026-12-11"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://www.theneurondaily.com/p/google-meta-aim-ai-at-disease",
+      "category": "models",
+      "headline": "😺 Google, Meta aim AI at disease",
+      "source": {
+        "name": "The Neuron",
+        "url": "https://www.theneurondaily.com/p/google-meta-aim-ai-at-disease",
+        "publishedDate": "2026-12-11"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "content_6b1ac76e1c0859b762037501",
+      "category": "safety-governance",
+      "headline": "Why Your AI Agents Need A Penalty Box, Not A Kill Switch",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/11/why-your-ai-agents-need-a-penalty-box-not-a-kill-switch/",
+        "publishedDate": "2026-12-11"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "content_6b1ac63d0db95c5d010e55c1",
+      "category": "ai-lifecycle",
+      "headline": "The Question I Ask Before Anyone Builds A Mobile App",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/11/the-question-i-ask-before-anyone-builds-a-mobile-app/",
+        "publishedDate": "2026-12-11"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "content_6af3ae2c23ef39b62cea842f",
+      "category": "research",
+      "headline": "Are We Teaching Children To Fear Sharks? New Research Raises Important Questions",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/sites/melissacristinamarquez/2026/12/11/are-we-teaching-children-to-fear-sharks-new-research-raises-important-questions/",
+        "publishedDate": "2026-12-11"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "content_6b1ac553c394145acaf282eb",
+      "category": "research",
+      "headline": "While AI Grabs Deal Headlines, The Biggest Opportunity May Be In The Energy Sector",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/11/while-ai-grabs-deal-headlines-the-biggest-opportunity-may-be-in-the-energy-sector/",
+        "publishedDate": "2026-12-11"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://huggingface.co/blog/hf-s3ream",
+      "category": "safety-governance",
+      "headline": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "source": {
+        "name": "Hugging Face — Blog",
+        "url": "https://huggingface.co/blog/hf-s3ream",
+        "publishedDate": "2026-12-11"
+      },
+      "traceToAnchors": []
+    },
     {
       "id": "https://www.theverge.com/?p=1053977",
       "category": "models",
@@ -581,83 +658,6 @@
       "source": {
         "name": "The Verge — Artificial Intelligence",
         "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
-        "publishedDate": "2026-11-30"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://tldr.tech/ai/2026-11-30",
-      "category": "models",
-      "headline": "Gemini account bans 🛑, Nvidia Auto-ontology 🧠, Claude sabotage rumors 🥷",
-      "source": {
-        "name": "TLDR AI",
-        "url": "https://tldr.tech/ai/2026-11-30",
-        "publishedDate": "2026-11-30"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "content_6b071fd3a43a39655071b3fc",
-      "category": "safety-governance",
-      "headline": "Why High-Risk Payment Systems Need A Shared View Of Fraud",
-      "source": {
-        "name": "Forbes — Innovation",
-        "url": "https://www.forbes.com/councils/forbestechcouncil/2026/11/30/why-high-risk-payment-systems-need-a-shared-view-of-fraud/",
-        "publishedDate": "2026-11-30"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "content_6b071e0ec0fb9e0700f615a4",
-      "category": "research",
-      "headline": "The Biggest Supply Chain Threat In 2027 Won't Be Tariffs, It'll Be Bad Data​",
-      "source": {
-        "name": "Forbes — Innovation",
-        "url": "https://www.forbes.com/councils/forbestechcouncil/2026/11/30/the-biggest-supply-chain-threat-in-2027-wont-be-tariffs-itll-be-bad-data/",
-        "publishedDate": "2026-11-30"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://huggingface.co/blog/allenai/olmicro",
-      "category": "models",
-      "headline": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-      "source": {
-        "name": "Hugging Face — Blog",
-        "url": "https://huggingface.co/blog/allenai/olmicro",
-        "publishedDate": "2026-11-30"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-      "category": "models",
-      "headline": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-      "source": {
-        "name": "Hugging Face — Blog",
-        "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-        "publishedDate": "2026-11-30"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://developer.nvidia.com/blog/?p=125781",
-      "category": "ai-lifecycle",
-      "headline": "Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents",
-      "source": {
-        "name": "NVIDIA — Technical Blog",
-        "url": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/",
-        "publishedDate": "2026-11-30"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-      "category": "safety-governance",
-      "headline": "State of Open Source on Hugging Face: Fall 2026",
-      "source": {
-        "name": "Hugging Face — Blog",
-        "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
         "publishedDate": "2026-11-30"
       },
       "traceToAnchors": []

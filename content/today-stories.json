@@ -1,7 +1,18 @@
 {
-  "lastUpdated": "2026-12-11T13:21:03.480Z",
+  "lastUpdated": "2026-12-12T09:05:58.881Z",
   "freshnessState": "fresh",
   "stories": [
+    {
+      "id": "content_6b1933c87c80cff3de34ac26",
+      "category": "models",
+      "headline": "Geminid Meteor Shower Peaks This Weekend—Here’s The Best Times To Look",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/sites/jamiecartereurope/2026/12/12/geminid-meteor-shower-peaks-this-weekend-heres-the-best-times-to-look/",
+        "publishedDate": "2026-12-12"
+      },
+      "traceToAnchors": []
+    },
     {
       "id": "https://www.theverge.com/?p=1053803",
       "category": "models",
@@ -75,6 +86,28 @@
       "source": {
         "name": "Hugging Face — Blog",
         "url": "https://huggingface.co/blog/hf-s3ream",
+        "publishedDate": "2026-12-11"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "category": "compute-energy",
+      "headline": "Easing power grid congestion",
+      "source": {
+        "name": "Google DeepMind — Blog",
+        "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+        "publishedDate": "2026-12-11"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://www.theverge.com/?p=1055315",
+      "category": "models",
+      "headline": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "source": {
+        "name": "The Verge — Artificial Intelligence",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
         "publishedDate": "2026-12-11"
       },
       "traceToAnchors": []
@@ -626,39 +659,6 @@
         "name": "NVIDIA — Technical Blog",
         "url": "https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks/",
         "publishedDate": "2026-12-01"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://developer.nvidia.com/blog/?p=125878",
-      "category": "ai-lifecycle",
-      "headline": "Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture",
-      "source": {
-        "name": "NVIDIA — Technical Blog",
-        "url": "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/",
-        "publishedDate": "2026-12-01"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "content_6b0d05a4a2cb785ccecd150a",
-      "category": "models",
-      "headline": "Google Forces AI Agents Onto MCP To Reach Gmail And Drive Data",
-      "source": {
-        "name": "Forbes — Innovation",
-        "url": "https://www.forbes.com/sites/janakirammsv/2026/11/30/google-forces-ai-agents-onto-mcp-to-reach-gmail-and-drive-data/",
-        "publishedDate": "2026-11-30"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://www.theverge.com/?p=1046293",
-      "category": "models",
-      "headline": "Amazon launches AI office apps to challenge Microsoft and Google",
-      "source": {
-        "name": "The Verge — Artificial Intelligence",
-        "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
-        "publishedDate": "2026-11-30"
       },
       "traceToAnchors": []
     }

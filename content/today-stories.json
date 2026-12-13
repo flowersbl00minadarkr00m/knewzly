@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T09:05:58.881Z",
+  "lastUpdated": "2026-12-13T03:47:58.764Z",
   "freshnessState": "fresh",
   "stories": [
     {
@@ -9,6 +9,17 @@
       "source": {
         "name": "Forbes — Innovation",
         "url": "https://www.forbes.com/sites/jamiecartereurope/2026/12/12/geminid-meteor-shower-peaks-this-weekend-heres-the-best-times-to-look/",
+        "publishedDate": "2026-12-12"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "content_6b1db7a7884071caa18e4939",
+      "category": "safety-governance",
+      "headline": "Getting ChatGPT And Other AI Chatbots To Be Emotionally Calm And Generate Level-Headed Responses",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/sites/lanceeliot/2026/12/12/getting-chatgpt-and-other-ai-chatbots-to-be-emotionally-calm-and-generate-level-headed-responses/",
         "publishedDate": "2026-12-12"
       },
       "traceToAnchors": []
@@ -647,17 +658,6 @@
       "source": {
         "name": "NVIDIA — Technical Blog",
         "url": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/",
-        "publishedDate": "2026-12-01"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://developer.nvidia.com/blog/?p=125809",
-      "category": "ai-lifecycle",
-      "headline": "NVIDIA Aerial Sense: Unlocking High-Fidelity Sensing in Cellular Networks",
-      "source": {
-        "name": "NVIDIA — Technical Blog",
-        "url": "https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks/",
         "publishedDate": "2026-12-01"
       },
       "traceToAnchors": []

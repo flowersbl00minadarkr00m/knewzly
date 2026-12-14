@@ -1,7 +1,18 @@
 {
-  "lastUpdated": "2026-12-13T03:47:58.764Z",
+  "lastUpdated": "2026-12-14T12:04:58.206Z",
   "freshnessState": "fresh",
   "stories": [
+    {
+      "id": "content_6b1ae60f46aa9320add1fe23",
+      "category": "models",
+      "headline": "How Security Can Keep Up With AI Agents Moving Faster Than Ever",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/14/how-security-can-keep-up-with-ai-agents-moving-faster-than-ever/",
+        "publishedDate": "2026-12-14"
+      },
+      "traceToAnchors": []
+    },
     {
       "id": "content_6b1933c87c80cff3de34ac26",
       "category": "models",
@@ -647,17 +658,6 @@
       "source": {
         "name": "NVIDIA — Technical Blog",
         "url": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/",
-        "publishedDate": "2026-12-01"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://developer.nvidia.com/blog/?p=125916",
-      "category": "ai-lifecycle",
-      "headline": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
-      "source": {
-        "name": "NVIDIA — Technical Blog",
-        "url": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/",
         "publishedDate": "2026-12-01"
       },
       "traceToAnchors": []

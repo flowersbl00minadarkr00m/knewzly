@@ -1,7 +1,51 @@
 {
-  "lastUpdated": "2026-12-14T12:04:58.206Z",
+  "lastUpdated": "2026-12-15T13:38:44.504Z",
   "freshnessState": "fresh",
   "stories": [
+    {
+      "id": "content_6b205539f0080cb50ca1ee02",
+      "category": "models",
+      "headline": "Designing Better Digital Experiences In The Age Of Agentic AI",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/15/designing-better-digital-experiences-in-the-age-of-agentic-ai/",
+        "publishedDate": "2026-12-15"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "content_6b1c59e0884071caa18e48fc",
+      "category": "ai-lifecycle",
+      "headline": "How Leaders Can Prepare Their Enterprises For Agentic AI",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/15/how-leaders-can-prepare-their-enterprises-for-agentic-ai/",
+        "publishedDate": "2026-12-15"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "content_6b1c5922884071caa18e48fa",
+      "category": "research",
+      "headline": "The Next AI Bottleneck: Why Smarter Agents Won’t Fix Siloed Organizations",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/15/the-next-ai-bottleneck-why-smarter-agents-wont-fix-siloed-organizations/",
+        "publishedDate": "2026-12-15"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "content_6b1c55d5266b09651b70482a",
+      "category": "ai-lifecycle",
+      "headline": "Don't Make Robotic Process Automation The Foundation Of Agentic AI Transformation",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/15/dont-make-robotic-process-automation-the-foundation-of-agentic-ai-transformation/",
+        "publishedDate": "2026-12-15"
+      },
+      "traceToAnchors": []
+    },
     {
       "id": "content_6b1ae60f46aa9320add1fe23",
       "category": "models",
@@ -9,6 +53,39 @@
       "source": {
         "name": "Forbes — Innovation",
         "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/14/how-security-can-keep-up-with-ai-agents-moving-faster-than-ever/",
+        "publishedDate": "2026-12-14"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://www.theverge.com/?p=1055733",
+      "category": "models",
+      "headline": "Gemini AI is getting a Muse-like agentic makeover",
+      "source": {
+        "name": "The Verge — Artificial Intelligence",
+        "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+        "publishedDate": "2026-12-14"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "6b2001264618bbb54e303802",
+      "category": "models",
+      "headline": "Google Takes on Meta’s Muse With Gemini Agent",
+      "source": {
+        "name": "Wired — Artificial Intelligence",
+        "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+        "publishedDate": "2026-12-14"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://developer.nvidia.com/blog/?p=126460",
+      "category": "ai-lifecycle",
+      "headline": "Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt",
+      "source": {
+        "name": "NVIDIA — Technical Blog",
+        "url": "https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/",
         "publishedDate": "2026-12-14"
       },
       "traceToAnchors": []
@@ -581,83 +658,6 @@
       "source": {
         "name": "Forbes — Innovation",
         "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/01/architecting-the-autonomous-enterprise-a-boardroom-guide-for-addressing-agentic-ai-risks/",
-        "publishedDate": "2026-12-01"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://www.technologyreview.com/?p=1148615",
-      "category": "ai-lifecycle",
-      "headline": "Building the next cognitive network",
-      "source": {
-        "name": "MIT Technology Review — Artificial Intelligence",
-        "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-        "publishedDate": "2026-12-01"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://news.microsoft.com/source/?p=26622",
-      "category": "ai-lifecycle",
-      "headline": "Designing tomorrow’s airport journeys with the help of Microsoft Copilot",
-      "source": {
-        "name": "Microsoft — AI news",
-        "url": "https://news.microsoft.com/source/emea/features/designing-tomorrows-airport-journeys-with-the-help-of-microsoft-copilot/",
-        "publishedDate": "2026-12-01"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-      "category": "research",
-      "headline": "Accurate scientific data curation and citation verification with Google Antigravity",
-      "source": {
-        "name": "Google DeepMind — Blog",
-        "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-        "publishedDate": "2026-12-01"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://www.theverge.com/?p=1037317",
-      "category": "models",
-      "headline": "Muse Charm launches this week, and it’s going on sale today",
-      "source": {
-        "name": "The Verge — Artificial Intelligence",
-        "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
-        "publishedDate": "2026-12-01"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://huggingface.co/blog/allenai/dr-tulu2",
-      "category": "models",
-      "headline": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-      "source": {
-        "name": "Hugging Face — Blog",
-        "url": "https://huggingface.co/blog/allenai/dr-tulu2",
-        "publishedDate": "2026-12-01"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-      "category": "ai-lifecycle",
-      "headline": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-      "source": {
-        "name": "Hugging Face — Blog",
-        "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-        "publishedDate": "2026-12-01"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://developer.nvidia.com/blog/?p=125864",
-      "category": "ai-lifecycle",
-      "headline": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
-      "source": {
-        "name": "NVIDIA — Technical Blog",
-        "url": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/",
         "publishedDate": "2026-12-01"
       },
       "traceToAnchors": []

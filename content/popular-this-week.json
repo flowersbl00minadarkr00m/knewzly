@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "methodologyVersion": "weekly-momentum-v1",
-  "windowStart": "2026-12-09T08:19:21.079Z",
-  "windowEnd": "2026-12-16T08:19:21.079Z",
-  "lastAttemptedAt": "2026-12-16T08:19:21.079Z",
-  "lastSuccessfulAt": "2026-12-16T08:19:21.079Z",
+  "windowStart": "2026-12-09T20:42:27.546Z",
+  "windowEnd": "2026-12-16T20:42:27.546Z",
+  "lastAttemptedAt": "2026-12-16T20:42:27.546Z",
+  "lastSuccessfulAt": "2026-12-16T20:42:27.546Z",
   "status": "partial",
   "providers": {
     "gdelt": {
@@ -12,7 +12,7 @@
     },
     "hackerNews": {
       "status": "ok",
-      "sampledAt": "2026-12-16T08:19:21.079Z",
+      "sampledAt": "2026-12-16T20:42:27.546Z",
       "itemCount": 200
     },
     "bluesky": {
@@ -22,20 +22,20 @@
   "entries": [
     {
       "rank": 1,
-      "leadStoryId": "content_6b208583f0080cb50ca1ee0a",
+      "leadStoryId": "6b1af6c8995df94efb06d52a",
       "memberStoryIds": [
-        "content_6b208583f0080cb50ca1ee0a"
+        "6b1af6c8995df94efb06d52a"
       ],
-      "category": "models",
+      "category": "ai-lifecycle",
       "publishedAt": "2026-12-16T00:00:00.000Z",
-      "momentumScore": 0.4341819430412855,
+      "momentumScore": 0.4131187972551932,
       "signals": {
         "coverage": {
           "state": "observed",
           "basis": "canonical_today_sources",
           "independentOutletCount": 1,
           "sampledDomains": [
-            "forbes.com"
+            "wired.com"
           ]
         },
         "hackerNews": {
@@ -43,7 +43,7 @@
         },
         "recency": {
           "state": "observed",
-          "ageHours": 8.322521944444444
+          "ageHours": 20.707651666666667
         },
         "bluesky": {
           "state": "not_configured"
@@ -52,13 +52,13 @@
     },
     {
       "rank": 2,
-      "leadStoryId": "content_6b2175aa1839dbe274e2bf7a",
+      "leadStoryId": "content_6b208583f0080cb50ca1ee0a",
       "memberStoryIds": [
-        "content_6b2175aa1839dbe274e2bf7a"
+        "content_6b208583f0080cb50ca1ee0a"
       ],
-      "category": "research",
+      "category": "models",
       "publishedAt": "2026-12-16T00:00:00.000Z",
-      "momentumScore": 0.4341819430412855,
+      "momentumScore": 0.4131187972551932,
       "signals": {
         "coverage": {
           "state": "observed",
@@ -73,7 +73,7 @@
         },
         "recency": {
           "state": "observed",
-          "ageHours": 8.322521944444444
+          "ageHours": 20.707651666666667
         },
         "bluesky": {
           "state": "not_configured"
@@ -82,13 +82,13 @@
     },
     {
       "rank": 3,
-      "leadStoryId": "content_6b1c55d5266b09651b70482a",
+      "leadStoryId": "content_6b2175aa1839dbe274e2bf7a",
       "memberStoryIds": [
-        "content_6b1c55d5266b09651b70482a"
+        "content_6b2175aa1839dbe274e2bf7a"
       ],
-      "category": "ai-lifecycle",
-      "publishedAt": "2026-12-15T00:00:00.000Z",
-      "momentumScore": 0.3933656165106732,
+      "category": "research",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "momentumScore": 0.4131187972551932,
       "signals": {
         "coverage": {
           "state": "observed",
@@ -103,7 +103,7 @@
         },
         "recency": {
           "state": "observed",
-          "ageHours": 32.322521944444446
+          "ageHours": 20.707651666666667
         },
         "bluesky": {
           "state": "not_configured"
@@ -112,13 +112,13 @@
     },
     {
       "rank": 4,
-      "leadStoryId": "content_6b1c5922884071caa18e48fa",
+      "leadStoryId": "content_6b22b8228baece9ef347be52",
       "memberStoryIds": [
-        "content_6b1c5922884071caa18e48fa"
+        "content_6b22b8228baece9ef347be52"
       ],
-      "category": "research",
-      "publishedAt": "2026-12-15T00:00:00.000Z",
-      "momentumScore": 0.3933656165106732,
+      "category": "models",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "momentumScore": 0.4131187972551932,
       "signals": {
         "coverage": {
           "state": "observed",
@@ -133,7 +133,7 @@
         },
         "recency": {
           "state": "observed",
-          "ageHours": 32.322521944444446
+          "ageHours": 20.707651666666667
         },
         "bluesky": {
           "state": "not_configured"
@@ -142,73 +142,13 @@
     },
     {
       "rank": 5,
-      "leadStoryId": "content_6b1c59e0884071caa18e48fc",
+      "leadStoryId": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
       "memberStoryIds": [
-        "content_6b1c59e0884071caa18e48fc"
-      ],
-      "category": "ai-lifecycle",
-      "publishedAt": "2026-12-15T00:00:00.000Z",
-      "momentumScore": 0.3933656165106732,
-      "signals": {
-        "coverage": {
-          "state": "observed",
-          "basis": "canonical_today_sources",
-          "independentOutletCount": 1,
-          "sampledDomains": [
-            "forbes.com"
-          ]
-        },
-        "hackerNews": {
-          "state": "not_observed"
-        },
-        "recency": {
-          "state": "observed",
-          "ageHours": 32.322521944444446
-        },
-        "bluesky": {
-          "state": "not_configured"
-        }
-      }
-    },
-    {
-      "rank": 6,
-      "leadStoryId": "content_6b205539f0080cb50ca1ee02",
-      "memberStoryIds": [
-        "content_6b205539f0080cb50ca1ee02"
+        "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
       ],
       "category": "models",
-      "publishedAt": "2026-12-15T00:00:00.000Z",
-      "momentumScore": 0.3933656165106732,
-      "signals": {
-        "coverage": {
-          "state": "observed",
-          "basis": "canonical_today_sources",
-          "independentOutletCount": 1,
-          "sampledDomains": [
-            "forbes.com"
-          ]
-        },
-        "hackerNews": {
-          "state": "not_observed"
-        },
-        "recency": {
-          "state": "observed",
-          "ageHours": 32.322521944444446
-        },
-        "bluesky": {
-          "state": "not_configured"
-        }
-      }
-    },
-    {
-      "rank": 7,
-      "leadStoryId": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "memberStoryIds": [
-        "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"
-      ],
-      "category": "models",
-      "publishedAt": "2026-12-15T00:00:00.000Z",
-      "momentumScore": 0.3933656165106732,
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "momentumScore": 0.4131187972551932,
       "signals": {
         "coverage": {
           "state": "observed",
@@ -223,7 +163,7 @@
         },
         "recency": {
           "state": "observed",
-          "ageHours": 32.322521944444446
+          "ageHours": 20.707651666666667
         },
         "bluesky": {
           "state": "not_configured"
@@ -231,14 +171,14 @@
       }
     },
     {
-      "rank": 8,
-      "leadStoryId": "https://developer.nvidia.com/blog/?p=126405",
+      "rank": 6,
+      "leadStoryId": "https://developer.nvidia.com/blog/?p=126466",
       "memberStoryIds": [
-        "https://developer.nvidia.com/blog/?p=126405"
+        "https://developer.nvidia.com/blog/?p=126466"
       ],
       "category": "ai-lifecycle",
-      "publishedAt": "2026-12-15T00:00:00.000Z",
-      "momentumScore": 0.3933656165106732,
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "momentumScore": 0.4131187972551932,
       "signals": {
         "coverage": {
           "state": "observed",
@@ -253,7 +193,67 @@
         },
         "recency": {
           "state": "observed",
-          "ageHours": 32.322521944444446
+          "ageHours": 20.707651666666667
+        },
+        "bluesky": {
+          "state": "not_configured"
+        }
+      }
+    },
+    {
+      "rank": 7,
+      "leadStoryId": "https://developer.nvidia.com/blog/?p=126543",
+      "memberStoryIds": [
+        "https://developer.nvidia.com/blog/?p=126543"
+      ],
+      "category": "ai-lifecycle",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "momentumScore": 0.4131187972551932,
+      "signals": {
+        "coverage": {
+          "state": "observed",
+          "basis": "canonical_today_sources",
+          "independentOutletCount": 1,
+          "sampledDomains": [
+            "developer.nvidia.com"
+          ]
+        },
+        "hackerNews": {
+          "state": "not_observed"
+        },
+        "recency": {
+          "state": "observed",
+          "ageHours": 20.707651666666667
+        },
+        "bluesky": {
+          "state": "not_configured"
+        }
+      }
+    },
+    {
+      "rank": 8,
+      "leadStoryId": "https://developer.nvidia.com/blog/?p=126603",
+      "memberStoryIds": [
+        "https://developer.nvidia.com/blog/?p=126603"
+      ],
+      "category": "ai-lifecycle",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "momentumScore": 0.4131187972551932,
+      "signals": {
+        "coverage": {
+          "state": "observed",
+          "basis": "canonical_today_sources",
+          "independentOutletCount": 1,
+          "sampledDomains": [
+            "developer.nvidia.com"
+          ]
+        },
+        "hackerNews": {
+          "state": "not_observed"
+        },
+        "recency": {
+          "state": "observed",
+          "ageHours": 20.707651666666667
         },
         "bluesky": {
           "state": "not_configured"
@@ -262,13 +262,13 @@
     },
     {
       "rank": 9,
-      "leadStoryId": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "leadStoryId": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
       "memberStoryIds": [
-        "https://huggingface.co/blog/ibm-research/rad-tfm"
+        "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security"
       ],
-      "category": "ai-lifecycle",
-      "publishedAt": "2026-12-15T00:00:00.000Z",
-      "momentumScore": 0.3933656165106732,
+      "category": "safety-governance",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "momentumScore": 0.4131187972551932,
       "signals": {
         "coverage": {
           "state": "observed",
@@ -283,7 +283,7 @@
         },
         "recency": {
           "state": "observed",
-          "ageHours": 32.322521944444446
+          "ageHours": 20.707651666666667
         },
         "bluesky": {
           "state": "not_configured"
@@ -292,20 +292,20 @@
     },
     {
       "rank": 10,
-      "leadStoryId": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "leadStoryId": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
       "memberStoryIds": [
-        "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
+        "https://openai.com/business/customer-stories/brex-daybreak-security-reviews"
       ],
-      "category": "research",
-      "publishedAt": "2026-12-15T00:00:00.000Z",
-      "momentumScore": 0.3933656165106732,
+      "category": "models",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "momentumScore": 0.4131187972551932,
       "signals": {
         "coverage": {
           "state": "observed",
           "basis": "canonical_today_sources",
           "independentOutletCount": 1,
           "sampledDomains": [
-            "huggingface.co"
+            "openai.com"
           ]
         },
         "hackerNews": {
@@ -313,7 +313,7 @@
         },
         "recency": {
           "state": "observed",
-          "ageHours": 32.322521944444446
+          "ageHours": 20.707651666666667
         },
         "bluesky": {
           "state": "not_configured"
@@ -322,13 +322,13 @@
     },
     {
       "rank": 11,
-      "leadStoryId": "https://www.theverge.com/?p=1056741",
+      "leadStoryId": "https://www.theverge.com/?p=1057321",
       "memberStoryIds": [
-        "https://www.theverge.com/?p=1056741"
+        "https://www.theverge.com/?p=1057321"
       ],
-      "category": "models",
-      "publishedAt": "2026-12-15T00:00:00.000Z",
-      "momentumScore": 0.3933656165106732,
+      "category": "safety-governance",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "momentumScore": 0.4131187972551932,
       "signals": {
         "coverage": {
           "state": "observed",
@@ -343,7 +343,7 @@
         },
         "recency": {
           "state": "observed",
-          "ageHours": 32.322521944444446
+          "ageHours": 20.707651666666667
         },
         "bluesky": {
           "state": "not_configured"
@@ -352,13 +352,13 @@
     },
     {
       "rank": 12,
-      "leadStoryId": "content_6b1db7a7884071caa18e4939",
+      "leadStoryId": "content_6b1c5922884071caa18e48fa",
       "memberStoryIds": [
-        "content_6b1db7a7884071caa18e4939"
+        "content_6b1c5922884071caa18e48fa"
       ],
-      "category": "safety-governance",
-      "publishedAt": "2026-12-12T00:00:00.000Z",
-      "momentumScore": 0.27091663691883644,
+      "category": "research",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "momentumScore": 0.372302470724581,
       "signals": {
         "coverage": {
           "state": "observed",
@@ -373,7 +373,7 @@
         },
         "recency": {
           "state": "observed",
-          "ageHours": 104.32252194444445
+          "ageHours": 44.70765166666666
         },
         "bluesky": {
           "state": "not_configured"

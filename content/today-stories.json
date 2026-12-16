@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T08:19:20.924Z",
+  "lastUpdated": "2026-12-16T20:42:27.365Z",
   "freshnessState": "fresh",
   "stories": [
     {
@@ -20,6 +20,138 @@
       "source": {
         "name": "Forbes — Innovation",
         "url": "https://www.forbes.com/sites/sandycarter/2026/12/15/ai-agents-reach-customers-only-where-meta-and-amazon-allow-it/",
+        "publishedDate": "2026-12-16"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "category": "models",
+      "headline": "How Brex is testing Daybreak to speed up security reviews",
+      "source": {
+        "name": "OpenAI — News",
+        "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+        "publishedDate": "2026-12-16"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "category": "models",
+      "headline": "Advancing frontier cyber defense with Gemini Titanium",
+      "source": {
+        "name": "Google DeepMind — Blog",
+        "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+        "publishedDate": "2026-12-16"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://www.theverge.com/?p=1057612",
+      "category": "models",
+      "headline": "You can talk to Muse on Meta’s AI smart glasses now",
+      "source": {
+        "name": "The Verge — Artificial Intelligence",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+        "publishedDate": "2026-12-16"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://www.theverge.com/?p=1057321",
+      "category": "safety-governance",
+      "headline": "OpenAI thinks AI agents need to get simpler",
+      "source": {
+        "name": "The Verge — Artificial Intelligence",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+        "publishedDate": "2026-12-16"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "6b1af6c8995df94efb06d52a",
+      "category": "ai-lifecycle",
+      "headline": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
+      "source": {
+        "name": "Wired — Artificial Intelligence",
+        "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
+        "publishedDate": "2026-12-16"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://tldr.tech/ai/2026-12-16",
+      "category": "models",
+      "headline": "Gemini Decision 2 🧠, Lyria 4 🎵, Beal proof 🧮",
+      "source": {
+        "name": "TLDR AI",
+        "url": "https://tldr.tech/ai/2026-12-16",
+        "publishedDate": "2026-12-16"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://www.theneurondaily.com/p/anthropic-has-43-000-ai-agents-at-work",
+      "category": "models",
+      "headline": "😺 Anthropic has 43,000 AI agents at work",
+      "source": {
+        "name": "The Neuron",
+        "url": "https://www.theneurondaily.com/p/anthropic-has-43-000-ai-agents-at-work",
+        "publishedDate": "2026-12-16"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "content_6b22b8228baece9ef347be52",
+      "category": "models",
+      "headline": "AI Agents Can Move Money Faster Than Companies Can Recover It",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/sites/jeffgapusan/2026/12/16/ai-agents-can-move-money-faster-than-companies-can-recover-it/",
+        "publishedDate": "2026-12-16"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "category": "safety-governance",
+      "headline": "Hugging Face Memo Series",
+      "source": {
+        "name": "Hugging Face — Blog",
+        "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+        "publishedDate": "2026-12-16"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://developer.nvidia.com/blog/?p=126543",
+      "category": "ai-lifecycle",
+      "headline": "Streaming Market Data at Scale with NVIDIA Holoscan Finance",
+      "source": {
+        "name": "NVIDIA — Technical Blog",
+        "url": "https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/",
+        "publishedDate": "2026-12-16"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://developer.nvidia.com/blog/?p=126603",
+      "category": "ai-lifecycle",
+      "headline": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
+      "source": {
+        "name": "NVIDIA — Technical Blog",
+        "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/",
+        "publishedDate": "2026-12-16"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://developer.nvidia.com/blog/?p=126466",
+      "category": "ai-lifecycle",
+      "headline": "Build Your Next AI Project Using Open Models on NVIDIA Jetson",
+      "source": {
+        "name": "NVIDIA — Technical Blog",
+        "url": "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/",
         "publishedDate": "2026-12-16"
       },
       "traceToAnchors": []
@@ -527,138 +659,6 @@
         "name": "Forbes — Innovation",
         "url": "https://www.forbes.com/sites/amd/2026/12/07/what-can-a-hollywood-studio-teach-leaders-about-agentic-ai/",
         "publishedDate": "2026-12-07"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://www.theverge.com/?p=1051371",
-      "category": "ai-lifecycle",
-      "headline": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-      "source": {
-        "name": "The Verge — Artificial Intelligence",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-        "publishedDate": "2026-12-07"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "content_6b131430814493f007e970da",
-      "category": "models",
-      "headline": "China Has Put The Metals Behind AI And The Grid On A 60-Day Leash",
-      "source": {
-        "name": "Forbes — Innovation",
-        "url": "https://www.forbes.com/sites/kensilverstein/2026/12/06/china-has-put-the-metals-behind-ai-and-the-grid-on-a-60-day-leash/",
-        "publishedDate": "2026-12-06"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://www.theverge.com/?p=1051081",
-      "category": "models",
-      "headline": "Apple could build an App Store for AI agents",
-      "source": {
-        "name": "The Verge — Artificial Intelligence",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-        "publishedDate": "2026-12-06"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "content_6b1413a2814493f007e97115",
-      "category": "research",
-      "headline": "Apple Watch Series 12 (RED) Hands-On: Natural Titanium Case, Exclusive Band, And $699 Price",
-      "source": {
-        "name": "Forbes — Innovation",
-        "url": "https://www.forbes.com/sites/davidphelan/2026/12/05/apple-watch-series-12-red-hands-on-natural-titanium-case-exclusive-band-and-699-price/",
-        "publishedDate": "2026-12-05"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "content_6b1212982d608903453f2381",
-      "category": "models",
-      "headline": "What To Watch This Weekend: New Shows And Movies To Stream On Netflix, Hulu, Prime Video, Apple TV And More",
-      "source": {
-        "name": "Forbes — Innovation",
-        "url": "https://www.forbes.com/sites/erikkain/2026/12/05/what-to-watch-this-weekend-new-shows-and-movies-to-stream-on-netflix-hulu-prime-video-apple-tv-and-more/",
-        "publishedDate": "2026-12-05"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "content_6b11a3d53afc2bae2c44ca39",
-      "category": "ai-lifecycle",
-      "headline": "​Beyond Automation: Rethinking The Economics Of The Agentic Enterprise",
-      "source": {
-        "name": "Forbes — Innovation",
-        "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/04/beyond-automation-rethinking-the-economics-of-the-agentic-enterprise/",
-        "publishedDate": "2026-12-04"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "content_6b11a33c983ac750aa0e783c",
-      "category": "ai-lifecycle",
-      "headline": "The Process Debt Bind: Why Automating Flawed Workflows Can Make Enterprise Problems Worse",
-      "source": {
-        "name": "Forbes — Innovation",
-        "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/04/the-process-debt-bind-why-automating-flawed-workflows-can-make-enterprise-problems-worse/",
-        "publishedDate": "2026-12-04"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "content_6b131fcb2d608903453f23e3",
-      "category": "ai-lifecycle",
-      "headline": "Open-Weight Models From Amazon And Salesforce Challenge The Economics Of AI",
-      "source": {
-        "name": "Forbes — Innovation",
-        "url": "https://www.forbes.com/sites/ronschmelzer/2026/12/04/open-weight-models-from-amazon-and-salesforce-challenge-the-economics-of-ai/",
-        "publishedDate": "2026-12-04"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://developer.nvidia.com/blog/?p=125118",
-      "category": "ai-lifecycle",
-      "headline": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
-      "source": {
-        "name": "NVIDIA — Technical Blog",
-        "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
-        "publishedDate": "2026-12-04"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://developer.nvidia.com/blog/?p=126127",
-      "category": "compute-energy",
-      "headline": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
-      "source": {
-        "name": "NVIDIA — Technical Blog",
-        "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/",
-        "publishedDate": "2026-12-04"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://www.technologyreview.com/?p=1148908",
-      "category": "ai-lifecycle",
-      "headline": "Building for two complementary modes of AI work",
-      "source": {
-        "name": "MIT Technology Review — Artificial Intelligence",
-        "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
-        "publishedDate": "2026-12-03"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://openai.com/business/customer-stories/intuit",
-      "category": "ai-lifecycle",
-      "headline": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "source": {
-        "name": "OpenAI — News",
-        "url": "https://openai.com/business/customer-stories/intuit",
-        "publishedDate": "2026-12-03"
       },
       "traceToAnchors": []
     }

@@ -1,7 +1,29 @@
 {
-  "lastUpdated": "2026-12-15T13:38:44.504Z",
+  "lastUpdated": "2026-12-16T08:19:20.924Z",
   "freshnessState": "fresh",
   "stories": [
+    {
+      "id": "content_6b2175aa1839dbe274e2bf7a",
+      "category": "research",
+      "headline": "CES 2027: Why AI’s Next Big Test Is The Real World",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/sites/bernardmarr/2026/12/16/ces-2027-why-ais-next-big-test-is-the-real-world/",
+        "publishedDate": "2026-12-16"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "content_6b208583f0080cb50ca1ee0a",
+      "category": "models",
+      "headline": "AI Agents Reach Customers Only Where Meta And Amazon Allow It",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/sites/sandycarter/2026/12/15/ai-agents-reach-customers-only-where-meta-and-amazon-allow-it/",
+        "publishedDate": "2026-12-16"
+      },
+      "traceToAnchors": []
+    },
     {
       "id": "content_6b205539f0080cb50ca1ee02",
       "category": "models",
@@ -42,6 +64,61 @@
       "source": {
         "name": "Forbes — Innovation",
         "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/15/dont-make-robotic-process-automation-the-foundation-of-agentic-ai-transformation/",
+        "publishedDate": "2026-12-15"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "category": "models",
+      "headline": "How Gemini 4 is helping scientists accelerate their research",
+      "source": {
+        "name": "Google DeepMind — Blog",
+        "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+        "publishedDate": "2026-12-15"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://www.theverge.com/?p=1056741",
+      "category": "models",
+      "headline": "Google’s Lyria 4 lays out a song’s structure before generating it",
+      "source": {
+        "name": "The Verge — Artificial Intelligence",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+        "publishedDate": "2026-12-15"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "category": "research",
+      "headline": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "source": {
+        "name": "Hugging Face — Blog",
+        "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+        "publishedDate": "2026-12-15"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "category": "ai-lifecycle",
+      "headline": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "source": {
+        "name": "Hugging Face — Blog",
+        "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+        "publishedDate": "2026-12-15"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://developer.nvidia.com/blog/?p=126405",
+      "category": "ai-lifecycle",
+      "headline": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
+      "source": {
+        "name": "NVIDIA — Technical Blog",
+        "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
         "publishedDate": "2026-12-15"
       },
       "traceToAnchors": []
@@ -582,83 +659,6 @@
         "name": "OpenAI — News",
         "url": "https://openai.com/business/customer-stories/intuit",
         "publishedDate": "2026-12-03"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://openai.com/business/customer-stories/pillsbury",
-      "category": "ai-lifecycle",
-      "headline": "Pillsbury is rethinking access to its collective legal knowledge",
-      "source": {
-        "name": "OpenAI — News",
-        "url": "https://openai.com/business/customer-stories/pillsbury",
-        "publishedDate": "2026-12-03"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "content_6b11a0a5983ac750aa0e7839",
-      "category": "compute-energy",
-      "headline": "Nvidia’s Jensen Huang Finally Admits How Its Advanced AI Chips Ended Up In China",
-      "source": {
-        "name": "Forbes — Innovation",
-        "url": "https://www.forbes.com/sites/rashishrivastava/2026/12/03/nvidias-jensen-huang-finally-admits-how-its-advanced-ai-chips-ended-up-in-china/",
-        "publishedDate": "2026-12-03"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "content_6b04d412dbecb5d8e4d5814f",
-      "category": "models",
-      "headline": "Google Launches MedGemma 2, Its Most Advanced Healthcare Model Yet",
-      "source": {
-        "name": "Forbes — Innovation",
-        "url": "https://www.forbes.com/sites/saibala/2026/12/03/google-launches-medgemma-2-its-most-advanced-healthcare-model-yet/",
-        "publishedDate": "2026-12-03"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://tldr.tech/ai/2026-12-02",
-      "category": "safety-governance",
-      "headline": "Amazon Ergo 🏋️, Nemotron 4 ⚙️, state of post-training 🧠",
-      "source": {
-        "name": "TLDR AI",
-        "url": "https://tldr.tech/ai/2026-12-02",
-        "publishedDate": "2026-12-02"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "6ad2a2c6ed537a678394d002",
-      "category": "research",
-      "headline": "The Inside Story of How ‘Blade Runner 2099’ Re-Creates One of Sci-Fi’s Most Iconic Worlds",
-      "source": {
-        "name": "Wired — Artificial Intelligence",
-        "url": "https://www.wired.com/story/blade-runner-2099-behind-the-scenes/",
-        "publishedDate": "2026-12-01"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://www.theneurondaily.com/p/anthropic-and-openai-want-ai-speed-limits",
-      "category": "models",
-      "headline": "😺 Anthropic and OpenAI want AI speed limits",
-      "source": {
-        "name": "The Neuron",
-        "url": "https://www.theneurondaily.com/p/anthropic-and-openai-want-ai-speed-limits",
-        "publishedDate": "2026-12-01"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "content_6b07386e2a30eb3108195d32",
-      "category": "ai-lifecycle",
-      "headline": "​Architecting The Autonomous Enterprise: A Boardroom Guide For Addressing Agentic AI Risks",
-      "source": {
-        "name": "Forbes — Innovation",
-        "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/01/architecting-the-autonomous-enterprise-a-boardroom-guide-for-addressing-agentic-ai-risks/",
-        "publishedDate": "2026-12-01"
       },
       "traceToAnchors": []
     }

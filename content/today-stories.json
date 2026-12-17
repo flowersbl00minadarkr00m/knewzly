@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T20:42:27.365Z",
+  "lastUpdated": "2026-12-17T04:24:15.847Z",
   "freshnessState": "fresh",
   "stories": [
     {
@@ -152,6 +152,28 @@
       "source": {
         "name": "NVIDIA — Technical Blog",
         "url": "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/",
+        "publishedDate": "2026-12-16"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "6b204a1904502a379de2c46a",
+      "category": "safety-governance",
+      "headline": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
+      "source": {
+        "name": "Wired — Artificial Intelligence",
+        "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
+        "publishedDate": "2026-12-16"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "content_6b22bf95f8d35142121178ae",
+      "category": "models",
+      "headline": "The Agentic AI Cyber Threat: What Measures Every Business Must Take",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/sites/chuckbrooks/2026/12/16/the-agentic-ai-cyber-threat-what-measures-every-business-must-take/",
         "publishedDate": "2026-12-16"
       },
       "traceToAnchors": []
@@ -636,28 +658,6 @@
       "source": {
         "name": "The Neuron",
         "url": "https://www.theneurondaily.com/p/deepmind-turned-28-000-papers-into-code",
-        "publishedDate": "2026-12-07"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "content_6b16e17e664e9eed9ad99de9",
-      "category": "research",
-      "headline": "Pico Space Pro May Be The Next Best Thing To A Meta Quest 4",
-      "source": {
-        "name": "Forbes — Innovation",
-        "url": "https://www.forbes.com/sites/andrewwilliams/2026/12/07/pico-space-pro-may-be-the-next-best-thing-to-a-meta-quest-4/",
-        "publishedDate": "2026-12-07"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "content_6b0dec443f99e29654de867d",
-      "category": "ai-lifecycle",
-      "headline": "What Can A Hollywood Studio Teach Leaders About Agentic AI?",
-      "source": {
-        "name": "Forbes — Innovation",
-        "url": "https://www.forbes.com/sites/amd/2026/12/07/what-can-a-hollywood-studio-teach-leaders-about-agentic-ai/",
         "publishedDate": "2026-12-07"
       },
       "traceToAnchors": []

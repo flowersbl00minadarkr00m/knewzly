@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "methodologyVersion": "weekly-momentum-v1",
-  "windowStart": "2026-12-10T04:24:15.979Z",
-  "windowEnd": "2026-12-17T04:24:15.979Z",
-  "lastAttemptedAt": "2026-12-17T04:24:15.979Z",
-  "lastSuccessfulAt": "2026-12-17T04:24:15.979Z",
+  "windowStart": "2026-12-10T12:15:30.591Z",
+  "windowEnd": "2026-12-17T12:15:30.591Z",
+  "lastAttemptedAt": "2026-12-17T12:15:30.591Z",
+  "lastSuccessfulAt": "2026-12-17T12:15:30.591Z",
   "status": "partial",
   "providers": {
     "gdelt": {
@@ -12,7 +12,7 @@
     },
     "hackerNews": {
       "status": "ok",
-      "sampledAt": "2026-12-17T04:24:15.979Z",
+      "sampledAt": "2026-12-17T12:15:30.591Z",
       "itemCount": 200
     },
     "bluesky": {
@@ -22,20 +22,20 @@
   "entries": [
     {
       "rank": 1,
-      "leadStoryId": "6b1af6c8995df94efb06d52a",
+      "leadStoryId": "content_6b23c2f1ddd27c1483134807",
       "memberStoryIds": [
-        "6b1af6c8995df94efb06d52a"
+        "content_6b23c2f1ddd27c1483134807"
       ],
-      "category": "ai-lifecycle",
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "momentumScore": 0.4000290235401517,
+      "category": "research",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "momentumScore": 0.4274881070624495,
       "signals": {
         "coverage": {
           "state": "observed",
           "basis": "canonical_today_sources",
           "independentOutletCount": 1,
           "sampledDomains": [
-            "wired.com"
+            "forbes.com"
           ]
         },
         "hackerNews": {
@@ -43,7 +43,7 @@
         },
         "recency": {
           "state": "observed",
-          "ageHours": 28.40443861111111
+          "ageHours": 12.2584975
         },
         "bluesky": {
           "state": "not_configured"
@@ -52,13 +52,43 @@
     },
     {
       "rank": 2,
-      "leadStoryId": "6b204a1904502a379de2c46a",
+      "leadStoryId": "https://www.theneurondaily.com/p/google-s-cyber-ai-found-100-zero-days-in-48-hours",
       "memberStoryIds": [
-        "6b204a1904502a379de2c46a"
+        "https://www.theneurondaily.com/p/google-s-cyber-ai-found-100-zero-days-in-48-hours"
       ],
-      "category": "safety-governance",
+      "category": "models",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "momentumScore": 0.4274881070624495,
+      "signals": {
+        "coverage": {
+          "state": "observed",
+          "basis": "canonical_today_sources",
+          "independentOutletCount": 1,
+          "sampledDomains": [
+            "theneurondaily.com"
+          ]
+        },
+        "hackerNews": {
+          "state": "not_observed"
+        },
+        "recency": {
+          "state": "observed",
+          "ageHours": 12.2584975
+        },
+        "bluesky": {
+          "state": "not_configured"
+        }
+      }
+    },
+    {
+      "rank": 3,
+      "leadStoryId": "6b1af6c8995df94efb06d52a",
+      "memberStoryIds": [
+        "6b1af6c8995df94efb06d52a"
+      ],
+      "category": "ai-lifecycle",
       "publishedAt": "2026-12-16T00:00:00.000Z",
-      "momentumScore": 0.4000290235401517,
+      "momentumScore": 0.3866717805318372,
       "signals": {
         "coverage": {
           "state": "observed",
@@ -73,37 +103,7 @@
         },
         "recency": {
           "state": "observed",
-          "ageHours": 28.40443861111111
-        },
-        "bluesky": {
-          "state": "not_configured"
-        }
-      }
-    },
-    {
-      "rank": 3,
-      "leadStoryId": "content_6b208583f0080cb50ca1ee0a",
-      "memberStoryIds": [
-        "content_6b208583f0080cb50ca1ee0a"
-      ],
-      "category": "models",
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "momentumScore": 0.4000290235401517,
-      "signals": {
-        "coverage": {
-          "state": "observed",
-          "basis": "canonical_today_sources",
-          "independentOutletCount": 1,
-          "sampledDomains": [
-            "forbes.com"
-          ]
-        },
-        "hackerNews": {
-          "state": "not_observed"
-        },
-        "recency": {
-          "state": "observed",
-          "ageHours": 28.40443861111111
+          "ageHours": 36.2584975
         },
         "bluesky": {
           "state": "not_configured"
@@ -112,20 +112,20 @@
     },
     {
       "rank": 4,
-      "leadStoryId": "content_6b2175aa1839dbe274e2bf7a",
+      "leadStoryId": "6b204a1904502a379de2c46a",
       "memberStoryIds": [
-        "content_6b2175aa1839dbe274e2bf7a"
+        "6b204a1904502a379de2c46a"
       ],
-      "category": "research",
+      "category": "safety-governance",
       "publishedAt": "2026-12-16T00:00:00.000Z",
-      "momentumScore": 0.4000290235401517,
+      "momentumScore": 0.3866717805318372,
       "signals": {
         "coverage": {
           "state": "observed",
           "basis": "canonical_today_sources",
           "independentOutletCount": 1,
           "sampledDomains": [
-            "forbes.com"
+            "wired.com"
           ]
         },
         "hackerNews": {
@@ -133,7 +133,7 @@
         },
         "recency": {
           "state": "observed",
-          "ageHours": 28.40443861111111
+          "ageHours": 36.2584975
         },
         "bluesky": {
           "state": "not_configured"
@@ -142,13 +142,13 @@
     },
     {
       "rank": 5,
-      "leadStoryId": "content_6b22b8228baece9ef347be52",
+      "leadStoryId": "content_6b208583f0080cb50ca1ee0a",
       "memberStoryIds": [
-        "content_6b22b8228baece9ef347be52"
+        "content_6b208583f0080cb50ca1ee0a"
       ],
       "category": "models",
       "publishedAt": "2026-12-16T00:00:00.000Z",
-      "momentumScore": 0.4000290235401517,
+      "momentumScore": 0.3866717805318372,
       "signals": {
         "coverage": {
           "state": "observed",
@@ -163,7 +163,7 @@
         },
         "recency": {
           "state": "observed",
-          "ageHours": 28.40443861111111
+          "ageHours": 36.2584975
         },
         "bluesky": {
           "state": "not_configured"
@@ -172,13 +172,13 @@
     },
     {
       "rank": 6,
-      "leadStoryId": "content_6b22bf95f8d35142121178ae",
+      "leadStoryId": "content_6b2175aa1839dbe274e2bf7a",
       "memberStoryIds": [
-        "content_6b22bf95f8d35142121178ae"
+        "content_6b2175aa1839dbe274e2bf7a"
       ],
-      "category": "models",
+      "category": "research",
       "publishedAt": "2026-12-16T00:00:00.000Z",
-      "momentumScore": 0.4000290235401517,
+      "momentumScore": 0.3866717805318372,
       "signals": {
         "coverage": {
           "state": "observed",
@@ -193,7 +193,7 @@
         },
         "recency": {
           "state": "observed",
-          "ageHours": 28.40443861111111
+          "ageHours": 36.2584975
         },
         "bluesky": {
           "state": "not_configured"
@@ -202,20 +202,20 @@
     },
     {
       "rank": 7,
-      "leadStoryId": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "leadStoryId": "content_6b22b8228baece9ef347be52",
       "memberStoryIds": [
-        "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+        "content_6b22b8228baece9ef347be52"
       ],
       "category": "models",
       "publishedAt": "2026-12-16T00:00:00.000Z",
-      "momentumScore": 0.4000290235401517,
+      "momentumScore": 0.3866717805318372,
       "signals": {
         "coverage": {
           "state": "observed",
           "basis": "canonical_today_sources",
           "independentOutletCount": 1,
           "sampledDomains": [
-            "deepmind.google"
+            "forbes.com"
           ]
         },
         "hackerNews": {
@@ -223,7 +223,7 @@
         },
         "recency": {
           "state": "observed",
-          "ageHours": 28.40443861111111
+          "ageHours": 36.2584975
         },
         "bluesky": {
           "state": "not_configured"
@@ -232,20 +232,20 @@
     },
     {
       "rank": 8,
-      "leadStoryId": "https://developer.nvidia.com/blog/?p=126466",
+      "leadStoryId": "content_6b22bf95f8d35142121178ae",
       "memberStoryIds": [
-        "https://developer.nvidia.com/blog/?p=126466"
+        "content_6b22bf95f8d35142121178ae"
       ],
-      "category": "ai-lifecycle",
+      "category": "models",
       "publishedAt": "2026-12-16T00:00:00.000Z",
-      "momentumScore": 0.4000290235401517,
+      "momentumScore": 0.3866717805318372,
       "signals": {
         "coverage": {
           "state": "observed",
           "basis": "canonical_today_sources",
           "independentOutletCount": 1,
           "sampledDomains": [
-            "developer.nvidia.com"
+            "forbes.com"
           ]
         },
         "hackerNews": {
@@ -253,7 +253,7 @@
         },
         "recency": {
           "state": "observed",
-          "ageHours": 28.40443861111111
+          "ageHours": 36.2584975
         },
         "bluesky": {
           "state": "not_configured"
@@ -262,13 +262,13 @@
     },
     {
       "rank": 9,
-      "leadStoryId": "https://developer.nvidia.com/blog/?p=126543",
+      "leadStoryId": "https://developer.nvidia.com/blog/?p=126466",
       "memberStoryIds": [
-        "https://developer.nvidia.com/blog/?p=126543"
+        "https://developer.nvidia.com/blog/?p=126466"
       ],
       "category": "ai-lifecycle",
       "publishedAt": "2026-12-16T00:00:00.000Z",
-      "momentumScore": 0.4000290235401517,
+      "momentumScore": 0.3866717805318372,
       "signals": {
         "coverage": {
           "state": "observed",
@@ -283,7 +283,7 @@
         },
         "recency": {
           "state": "observed",
-          "ageHours": 28.40443861111111
+          "ageHours": 36.2584975
         },
         "bluesky": {
           "state": "not_configured"
@@ -292,13 +292,13 @@
     },
     {
       "rank": 10,
-      "leadStoryId": "https://developer.nvidia.com/blog/?p=126603",
+      "leadStoryId": "https://developer.nvidia.com/blog/?p=126543",
       "memberStoryIds": [
-        "https://developer.nvidia.com/blog/?p=126603"
+        "https://developer.nvidia.com/blog/?p=126543"
       ],
       "category": "ai-lifecycle",
       "publishedAt": "2026-12-16T00:00:00.000Z",
-      "momentumScore": 0.4000290235401517,
+      "momentumScore": 0.3866717805318372,
       "signals": {
         "coverage": {
           "state": "observed",
@@ -313,7 +313,7 @@
         },
         "recency": {
           "state": "observed",
-          "ageHours": 28.40443861111111
+          "ageHours": 36.2584975
         },
         "bluesky": {
           "state": "not_configured"
@@ -322,13 +322,43 @@
     },
     {
       "rank": 11,
+      "leadStoryId": "https://developer.nvidia.com/blog/?p=126603",
+      "memberStoryIds": [
+        "https://developer.nvidia.com/blog/?p=126603"
+      ],
+      "category": "ai-lifecycle",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "momentumScore": 0.3866717805318372,
+      "signals": {
+        "coverage": {
+          "state": "observed",
+          "basis": "canonical_today_sources",
+          "independentOutletCount": 1,
+          "sampledDomains": [
+            "developer.nvidia.com"
+          ]
+        },
+        "hackerNews": {
+          "state": "not_observed"
+        },
+        "recency": {
+          "state": "observed",
+          "ageHours": 36.2584975
+        },
+        "bluesky": {
+          "state": "not_configured"
+        }
+      }
+    },
+    {
+      "rank": 12,
       "leadStoryId": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
       "memberStoryIds": [
         "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security"
       ],
       "category": "safety-governance",
       "publishedAt": "2026-12-16T00:00:00.000Z",
-      "momentumScore": 0.4000290235401517,
+      "momentumScore": 0.3866717805318372,
       "signals": {
         "coverage": {
           "state": "observed",
@@ -343,37 +373,7 @@
         },
         "recency": {
           "state": "observed",
-          "ageHours": 28.40443861111111
-        },
-        "bluesky": {
-          "state": "not_configured"
-        }
-      }
-    },
-    {
-      "rank": 12,
-      "leadStoryId": "https://www.theverge.com/?p=1057321",
-      "memberStoryIds": [
-        "https://www.theverge.com/?p=1057321"
-      ],
-      "category": "safety-governance",
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "momentumScore": 0.4000290235401517,
-      "signals": {
-        "coverage": {
-          "state": "observed",
-          "basis": "canonical_today_sources",
-          "independentOutletCount": 1,
-          "sampledDomains": [
-            "theverge.com"
-          ]
-        },
-        "hackerNews": {
-          "state": "not_observed"
-        },
-        "recency": {
-          "state": "observed",
-          "ageHours": 28.40443861111111
+          "ageHours": 36.2584975
         },
         "bluesky": {
           "state": "not_configured"

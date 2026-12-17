@@ -1,7 +1,29 @@
 {
-  "lastUpdated": "2026-12-17T04:24:15.847Z",
+  "lastUpdated": "2026-12-17T12:15:30.462Z",
   "freshnessState": "fresh",
   "stories": [
+    {
+      "id": "https://www.theneurondaily.com/p/google-s-cyber-ai-found-100-zero-days-in-48-hours",
+      "category": "models",
+      "headline": "🐱 Google's cyber AI found 100+ zero-days in 48 hours",
+      "source": {
+        "name": "The Neuron",
+        "url": "https://www.theneurondaily.com/p/google-s-cyber-ai-found-100-zero-days-in-48-hours",
+        "publishedDate": "2026-12-17"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "content_6b23c2f1ddd27c1483134807",
+      "category": "research",
+      "headline": "Beyond Buffett’s Fortune: What Comes Next For Private Wealth?",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/sites/ninaseega/2026/12/17/beyond-buffetts-fortune-what-comes-next-for-private-wealth/",
+        "publishedDate": "2026-12-17"
+      },
+      "traceToAnchors": []
+    },
     {
       "id": "content_6b2175aa1839dbe274e2bf7a",
       "category": "research",
@@ -637,28 +659,6 @@
         "name": "NVIDIA — Technical Blog",
         "url": "https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/",
         "publishedDate": "2026-12-08"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://tldr.tech/ai/2026-12-07",
-      "category": "models",
-      "headline": "Gemini growth 📈, Anthropic OpenAI cryptography 🔒, harness bitter lesson 👨‍💻",
-      "source": {
-        "name": "TLDR AI",
-        "url": "https://tldr.tech/ai/2026-12-07",
-        "publishedDate": "2026-12-07"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://www.theneurondaily.com/p/deepmind-turned-28-000-papers-into-code",
-      "category": "research",
-      "headline": "😺 DeepMind turned 28,000 papers into code",
-      "source": {
-        "name": "The Neuron",
-        "url": "https://www.theneurondaily.com/p/deepmind-turned-28-000-papers-into-code",
-        "publishedDate": "2026-12-07"
       },
       "traceToAnchors": []
     }

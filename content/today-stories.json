@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T12:15:30.462Z",
+  "lastUpdated": "2026-12-17T21:43:47.071Z",
   "freshnessState": "fresh",
   "stories": [
     {
@@ -20,6 +20,83 @@
       "source": {
         "name": "Forbes — Innovation",
         "url": "https://www.forbes.com/sites/ninaseega/2026/12/17/beyond-buffetts-fortune-what-comes-next-for-private-wealth/",
+        "publishedDate": "2026-12-17"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://www.theverge.com/?p=1058421",
+      "category": "safety-governance",
+      "headline": "You can use Claude to dictate text in other apps and websites now",
+      "source": {
+        "name": "The Verge — Artificial Intelligence",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+        "publishedDate": "2026-12-17"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://www.theverge.com/?p=1057751",
+      "category": "research",
+      "headline": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+      "source": {
+        "name": "The Verge — Artificial Intelligence",
+        "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+        "publishedDate": "2026-12-17"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "6b23f11c2046b3c966f62de3",
+      "category": "models",
+      "headline": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
+      "source": {
+        "name": "Wired — Artificial Intelligence",
+        "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
+        "publishedDate": "2026-12-17"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "6b22b96ae20a9640c295783a",
+      "category": "models",
+      "headline": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
+      "source": {
+        "name": "Wired — Artificial Intelligence",
+        "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+        "publishedDate": "2026-12-17"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://tldr.tech/ai/2026-12-17",
+      "category": "models",
+      "headline": "Gemini Titanium 🔐, Muse Video 2 🎬, Jev 1.16 💡",
+      "source": {
+        "name": "TLDR AI",
+        "url": "https://tldr.tech/ai/2026-12-17",
+        "publishedDate": "2026-12-17"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://developer.nvidia.com/blog/?p=126512",
+      "category": "ai-lifecycle",
+      "headline": "Ground Agents in Business Context with NVIDIA Auto-Ontology",
+      "source": {
+        "name": "NVIDIA — Technical Blog",
+        "url": "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/",
+        "publishedDate": "2026-12-17"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://developer.nvidia.com/blog/?p=126622",
+      "category": "ai-lifecycle",
+      "headline": "Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay",
+      "source": {
+        "name": "NVIDIA — Technical Blog",
+        "url": "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/",
         "publishedDate": "2026-12-17"
       },
       "traceToAnchors": []
@@ -581,83 +658,6 @@
       "source": {
         "name": "Forbes — Innovation",
         "url": "https://www.forbes.com/sites/brianmazique/2026/12/07/wwes-next-premium-live-event-is-on-saturday-but-american-fans-will-need-an-alarm-clock-to-watch-it/",
-        "publishedDate": "2026-12-08"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://www.theverge.com/?p=1052360",
-      "category": "models",
-      "headline": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-      "source": {
-        "name": "The Verge — Artificial Intelligence",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-        "publishedDate": "2026-12-08"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://www.theverge.com/?p=1052003",
-      "category": "ai-lifecycle",
-      "headline": "Canva’s new AI agent can design across its entire platform",
-      "source": {
-        "name": "The Verge — Artificial Intelligence",
-        "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-        "publishedDate": "2026-12-08"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://www.theverge.com/?p=1051620",
-      "category": "models",
-      "headline": "Google’s Nano Banana 3 AI image generator can match your custom style",
-      "source": {
-        "name": "The Verge — Artificial Intelligence",
-        "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
-        "publishedDate": "2026-12-08"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "6b16f79c657d4c5ba35b2781",
-      "category": "models",
-      "headline": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
-      "source": {
-        "name": "Wired — Artificial Intelligence",
-        "url": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
-        "publishedDate": "2026-12-08"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://huggingface.co/blog/allenai/specter3",
-      "category": "models",
-      "headline": "SPECTER3: Embeddings for scientific search and patent retrieval",
-      "source": {
-        "name": "Hugging Face — Blog",
-        "url": "https://huggingface.co/blog/allenai/specter3",
-        "publishedDate": "2026-12-08"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://developer.nvidia.com/blog/?p=126308",
-      "category": "compute-energy",
-      "headline": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
-      "source": {
-        "name": "NVIDIA — Technical Blog",
-        "url": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/",
-        "publishedDate": "2026-12-08"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://developer.nvidia.com/blog/?p=126332",
-      "category": "ai-lifecycle",
-      "headline": "Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell",
-      "source": {
-        "name": "NVIDIA — Technical Blog",
-        "url": "https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/",
         "publishedDate": "2026-12-08"
       },
       "traceToAnchors": []

@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T17:17:15.019Z",
+  "lastUpdated": "2026-12-18T21:30:54.092Z",
   "freshnessState": "fresh",
   "stories": [
     {
@@ -64,6 +64,17 @@
       "source": {
         "name": "Hugging Face — Blog",
         "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+        "publishedDate": "2026-12-18"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "content_6b259586f0a2286a71d11b47",
+      "category": "models",
+      "headline": "What To Watch This Weekend: New Shows And Movies To Stream On Netflix, Hulu, Prime Video, Apple TV And More",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/sites/erikkain/2026/12/18/what-to-watch-this-weekend-new-shows-and-movies-to-stream-on-netflix-hulu-prime-video-apple-tv-and-more/",
         "publishedDate": "2026-12-18"
       },
       "traceToAnchors": []
@@ -647,17 +658,6 @@
       "source": {
         "name": "Forbes — Innovation",
         "url": "https://www.forbes.com/sites/marcochiappetta/2026/12/10/synopsys-brings-agentic-ai-to-the-physics-of-chip-manufacturing/",
-        "publishedDate": "2026-12-10"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://huggingface.co/blog/phonon-15-languages",
-      "category": "research",
-      "headline": "Phonon TTS now speaks 15 languages",
-      "source": {
-        "name": "Hugging Face — Blog",
-        "url": "https://huggingface.co/blog/phonon-15-languages",
         "publishedDate": "2026-12-10"
       },
       "traceToAnchors": []

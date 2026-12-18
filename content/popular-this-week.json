@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "methodologyVersion": "weekly-momentum-v1",
-  "windowStart": "2026-12-11T11:54:13.166Z",
-  "windowEnd": "2026-12-18T11:54:13.166Z",
-  "lastAttemptedAt": "2026-12-18T11:54:13.166Z",
-  "lastSuccessfulAt": "2026-12-18T11:54:13.166Z",
+  "windowStart": "2026-12-11T17:17:15.194Z",
+  "windowEnd": "2026-12-18T17:17:15.194Z",
+  "lastAttemptedAt": "2026-12-18T17:17:15.194Z",
+  "lastSuccessfulAt": "2026-12-18T17:17:15.194Z",
   "status": "partial",
   "providers": {
     "gdelt": {
@@ -12,7 +12,7 @@
     },
     "hackerNews": {
       "status": "ok",
-      "sampledAt": "2026-12-18T11:54:13.166Z",
+      "sampledAt": "2026-12-18T17:17:15.194Z",
       "itemCount": 200
     },
     "bluesky": {
@@ -22,28 +22,33 @@
   "entries": [
     {
       "rank": 1,
-      "leadStoryId": "https://www.theverge.com/?p=1058774",
+      "leadStoryId": "https://openai.com/index/introducing-gpt-live-1-2",
       "memberStoryIds": [
-        "https://www.theverge.com/?p=1058774"
+        "https://openai.com/index/introducing-gpt-live-1-2"
       ],
-      "category": "research",
+      "category": "models",
       "publishedAt": "2026-12-18T00:00:00.000Z",
-      "momentumScore": 0.4280915769226158,
+      "momentumScore": 0.5006132000003196,
       "signals": {
         "coverage": {
           "state": "observed",
           "basis": "canonical_today_sources",
           "independentOutletCount": 1,
           "sampledDomains": [
-            "theverge.com"
+            "openai.com"
           ]
         },
         "hackerNews": {
-          "state": "not_observed"
+          "state": "observed",
+          "points": 152,
+          "comments": 42,
+          "itemIds": [
+            50953208
+          ]
         },
         "recency": {
           "state": "observed",
-          "ageHours": 11.903657222222222
+          "ageHours": 17.28755388888889
         },
         "bluesky": {
           "state": "not_configured"
@@ -52,73 +57,13 @@
     },
     {
       "rank": 2,
-      "leadStoryId": "6b22b96ae20a9640c295783a",
+      "leadStoryId": "content_6b22c7ad8baece9ef347be61",
       "memberStoryIds": [
-        "6b22b96ae20a9640c295783a"
+        "content_6b22c7ad8baece9ef347be61"
       ],
       "category": "models",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "momentumScore": 0.3872752503920035,
-      "signals": {
-        "coverage": {
-          "state": "observed",
-          "basis": "canonical_today_sources",
-          "independentOutletCount": 1,
-          "sampledDomains": [
-            "wired.com"
-          ]
-        },
-        "hackerNews": {
-          "state": "not_observed"
-        },
-        "recency": {
-          "state": "observed",
-          "ageHours": 35.90365722222222
-        },
-        "bluesky": {
-          "state": "not_configured"
-        }
-      }
-    },
-    {
-      "rank": 3,
-      "leadStoryId": "6b23f11c2046b3c966f62de3",
-      "memberStoryIds": [
-        "6b23f11c2046b3c966f62de3"
-      ],
-      "category": "models",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "momentumScore": 0.3872752503920035,
-      "signals": {
-        "coverage": {
-          "state": "observed",
-          "basis": "canonical_today_sources",
-          "independentOutletCount": 1,
-          "sampledDomains": [
-            "wired.com"
-          ]
-        },
-        "hackerNews": {
-          "state": "not_observed"
-        },
-        "recency": {
-          "state": "observed",
-          "ageHours": 35.90365722222222
-        },
-        "bluesky": {
-          "state": "not_configured"
-        }
-      }
-    },
-    {
-      "rank": 4,
-      "leadStoryId": "content_6b23c2f1ddd27c1483134807",
-      "memberStoryIds": [
-        "content_6b23c2f1ddd27c1483134807"
-      ],
-      "category": "research",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "momentumScore": 0.3872752503920035,
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "momentumScore": 0.41893529007454317,
       "signals": {
         "coverage": {
           "state": "observed",
@@ -133,7 +78,7 @@
         },
         "recency": {
           "state": "observed",
-          "ageHours": 35.90365722222222
+          "ageHours": 17.28755388888889
         },
         "bluesky": {
           "state": "not_configured"
@@ -141,21 +86,21 @@
       }
     },
     {
-      "rank": 5,
-      "leadStoryId": "https://developer.nvidia.com/blog/?p=126512",
+      "rank": 3,
+      "leadStoryId": "content_6b2549a2f1df82b4f50e2d34",
       "memberStoryIds": [
-        "https://developer.nvidia.com/blog/?p=126512"
+        "content_6b2549a2f1df82b4f50e2d34"
       ],
-      "category": "ai-lifecycle",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "momentumScore": 0.3872752503920035,
+      "category": "research",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "momentumScore": 0.41893529007454317,
       "signals": {
         "coverage": {
           "state": "observed",
           "basis": "canonical_today_sources",
           "independentOutletCount": 1,
           "sampledDomains": [
-            "developer.nvidia.com"
+            "forbes.com"
           ]
         },
         "hackerNews": {
@@ -163,7 +108,7 @@
         },
         "recency": {
           "state": "observed",
-          "ageHours": 35.90365722222222
+          "ageHours": 17.28755388888889
         },
         "bluesky": {
           "state": "not_configured"
@@ -171,44 +116,14 @@
       }
     },
     {
-      "rank": 6,
-      "leadStoryId": "https://developer.nvidia.com/blog/?p=126622",
+      "rank": 4,
+      "leadStoryId": "https://huggingface.co/blog/qwen4-harness-adapters",
       "memberStoryIds": [
-        "https://developer.nvidia.com/blog/?p=126622"
-      ],
-      "category": "ai-lifecycle",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "momentumScore": 0.3872752503920035,
-      "signals": {
-        "coverage": {
-          "state": "observed",
-          "basis": "canonical_today_sources",
-          "independentOutletCount": 1,
-          "sampledDomains": [
-            "developer.nvidia.com"
-          ]
-        },
-        "hackerNews": {
-          "state": "not_observed"
-        },
-        "recency": {
-          "state": "observed",
-          "ageHours": 35.90365722222222
-        },
-        "bluesky": {
-          "state": "not_configured"
-        }
-      }
-    },
-    {
-      "rank": 7,
-      "leadStoryId": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-      "memberStoryIds": [
-        "https://huggingface.co/blog/nvidia/nemotron-decide-handoff"
+        "https://huggingface.co/blog/qwen4-harness-adapters"
       ],
       "category": "models",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "momentumScore": 0.3872752503920035,
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "momentumScore": 0.41893529007454317,
       "signals": {
         "coverage": {
           "state": "observed",
@@ -223,7 +138,97 @@
         },
         "recency": {
           "state": "observed",
-          "ageHours": 35.90365722222222
+          "ageHours": 17.28755388888889
+        },
+        "bluesky": {
+          "state": "not_configured"
+        }
+      }
+    },
+    {
+      "rank": 5,
+      "leadStoryId": "https://www.theverge.com/?p=1058774",
+      "memberStoryIds": [
+        "https://www.theverge.com/?p=1058774"
+      ],
+      "category": "research",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "momentumScore": 0.41893529007454317,
+      "signals": {
+        "coverage": {
+          "state": "observed",
+          "basis": "canonical_today_sources",
+          "independentOutletCount": 1,
+          "sampledDomains": [
+            "theverge.com"
+          ]
+        },
+        "hackerNews": {
+          "state": "not_observed"
+        },
+        "recency": {
+          "state": "observed",
+          "ageHours": 17.28755388888889
+        },
+        "bluesky": {
+          "state": "not_configured"
+        }
+      }
+    },
+    {
+      "rank": 6,
+      "leadStoryId": "https://www.theverge.com/?p=1059029",
+      "memberStoryIds": [
+        "https://www.theverge.com/?p=1059029"
+      ],
+      "category": "models",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "momentumScore": 0.41893529007454317,
+      "signals": {
+        "coverage": {
+          "state": "observed",
+          "basis": "canonical_today_sources",
+          "independentOutletCount": 1,
+          "sampledDomains": [
+            "theverge.com"
+          ]
+        },
+        "hackerNews": {
+          "state": "not_observed"
+        },
+        "recency": {
+          "state": "observed",
+          "ageHours": 17.28755388888889
+        },
+        "bluesky": {
+          "state": "not_configured"
+        }
+      }
+    },
+    {
+      "rank": 7,
+      "leadStoryId": "content_6b23c2f1ddd27c1483134807",
+      "memberStoryIds": [
+        "content_6b23c2f1ddd27c1483134807"
+      ],
+      "category": "research",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "momentumScore": 0.37811896354393093,
+      "signals": {
+        "coverage": {
+          "state": "observed",
+          "basis": "canonical_today_sources",
+          "independentOutletCount": 1,
+          "sampledDomains": [
+            "forbes.com"
+          ]
+        },
+        "hackerNews": {
+          "state": "not_observed"
+        },
+        "recency": {
+          "state": "observed",
+          "ageHours": 41.28755388888889
         },
         "bluesky": {
           "state": "not_configured"
@@ -232,20 +237,20 @@
     },
     {
       "rank": 8,
-      "leadStoryId": "https://tldr.tech/ai/2026-12-17",
+      "leadStoryId": "https://developer.nvidia.com/blog/?p=126512",
       "memberStoryIds": [
-        "https://tldr.tech/ai/2026-12-17"
+        "https://developer.nvidia.com/blog/?p=126512"
       ],
-      "category": "models",
+      "category": "ai-lifecycle",
       "publishedAt": "2026-12-17T00:00:00.000Z",
-      "momentumScore": 0.3872752503920035,
+      "momentumScore": 0.37811896354393093,
       "signals": {
         "coverage": {
           "state": "observed",
           "basis": "canonical_today_sources",
           "independentOutletCount": 1,
           "sampledDomains": [
-            "tldr.tech"
+            "developer.nvidia.com"
           ]
         },
         "hackerNews": {
@@ -253,7 +258,7 @@
         },
         "recency": {
           "state": "observed",
-          "ageHours": 35.90365722222222
+          "ageHours": 41.28755388888889
         },
         "bluesky": {
           "state": "not_configured"
@@ -262,20 +267,20 @@
     },
     {
       "rank": 9,
-      "leadStoryId": "https://www.theverge.com/?p=1057751",
+      "leadStoryId": "https://developer.nvidia.com/blog/?p=126622",
       "memberStoryIds": [
-        "https://www.theverge.com/?p=1057751"
+        "https://developer.nvidia.com/blog/?p=126622"
       ],
-      "category": "research",
+      "category": "ai-lifecycle",
       "publishedAt": "2026-12-17T00:00:00.000Z",
-      "momentumScore": 0.3872752503920035,
+      "momentumScore": 0.37811896354393093,
       "signals": {
         "coverage": {
           "state": "observed",
           "basis": "canonical_today_sources",
           "independentOutletCount": 1,
           "sampledDomains": [
-            "theverge.com"
+            "developer.nvidia.com"
           ]
         },
         "hackerNews": {
@@ -283,7 +288,7 @@
         },
         "recency": {
           "state": "observed",
-          "ageHours": 35.90365722222222
+          "ageHours": 41.28755388888889
         },
         "bluesky": {
           "state": "not_configured"
@@ -292,13 +297,13 @@
     },
     {
       "rank": 10,
-      "leadStoryId": "https://www.theverge.com/?p=1058421",
+      "leadStoryId": "https://www.theverge.com/?p=1057751",
       "memberStoryIds": [
-        "https://www.theverge.com/?p=1058421"
+        "https://www.theverge.com/?p=1057751"
       ],
-      "category": "safety-governance",
+      "category": "research",
       "publishedAt": "2026-12-17T00:00:00.000Z",
-      "momentumScore": 0.3872752503920035,
+      "momentumScore": 0.37811896354393093,
       "signals": {
         "coverage": {
           "state": "observed",
@@ -313,7 +318,7 @@
         },
         "recency": {
           "state": "observed",
-          "ageHours": 35.90365722222222
+          "ageHours": 41.28755388888889
         },
         "bluesky": {
           "state": "not_configured"
@@ -322,20 +327,20 @@
     },
     {
       "rank": 11,
-      "leadStoryId": "6b1af6c8995df94efb06d52a",
+      "leadStoryId": "https://www.theverge.com/?p=1058421",
       "memberStoryIds": [
-        "6b1af6c8995df94efb06d52a"
+        "https://www.theverge.com/?p=1058421"
       ],
-      "category": "ai-lifecycle",
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "momentumScore": 0.34645892386139127,
+      "category": "safety-governance",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "momentumScore": 0.37811896354393093,
       "signals": {
         "coverage": {
           "state": "observed",
           "basis": "canonical_today_sources",
           "independentOutletCount": 1,
           "sampledDomains": [
-            "wired.com"
+            "theverge.com"
           ]
         },
         "hackerNews": {
@@ -343,7 +348,7 @@
         },
         "recency": {
           "state": "observed",
-          "ageHours": 59.90365722222222
+          "ageHours": 41.28755388888889
         },
         "bluesky": {
           "state": "not_configured"
@@ -352,13 +357,13 @@
     },
     {
       "rank": 12,
-      "leadStoryId": "6b204a1904502a379de2c46a",
+      "leadStoryId": "6b1af6c8995df94efb06d52a",
       "memberStoryIds": [
-        "6b204a1904502a379de2c46a"
+        "6b1af6c8995df94efb06d52a"
       ],
-      "category": "safety-governance",
+      "category": "ai-lifecycle",
       "publishedAt": "2026-12-16T00:00:00.000Z",
-      "momentumScore": 0.34645892386139127,
+      "momentumScore": 0.33730263701331864,
       "signals": {
         "coverage": {
           "state": "observed",
@@ -373,7 +378,7 @@
         },
         "recency": {
           "state": "observed",
-          "ageHours": 59.90365722222222
+          "ageHours": 65.2875538888889
         },
         "bluesky": {
           "state": "not_configured"

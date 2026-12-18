@@ -1,7 +1,18 @@
 {
-  "lastUpdated": "2026-12-17T21:43:47.071Z",
+  "lastUpdated": "2026-12-18T03:42:30.927Z",
   "freshnessState": "fresh",
   "stories": [
+    {
+      "id": "https://www.theverge.com/?p=1058774",
+      "category": "research",
+      "headline": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "source": {
+        "name": "The Verge — Artificial Intelligence",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+        "publishedDate": "2026-12-18"
+      },
+      "traceToAnchors": []
+    },
     {
       "id": "https://www.theneurondaily.com/p/google-s-cyber-ai-found-100-zero-days-in-48-hours",
       "category": "models",
@@ -97,6 +108,17 @@
       "source": {
         "name": "NVIDIA — Technical Blog",
         "url": "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/",
+        "publishedDate": "2026-12-17"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "category": "models",
+      "headline": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "source": {
+        "name": "Hugging Face — Blog",
+        "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
         "publishedDate": "2026-12-17"
       },
       "traceToAnchors": []
@@ -637,28 +659,6 @@
         "name": "Hugging Face — Blog",
         "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
         "publishedDate": "2026-12-09"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "content_6b11a852175989644ae28d22",
-      "category": "ai-lifecycle",
-      "headline": "2027 Tech Predictions: Welcome To The Age Of Agentic Governance",
-      "source": {
-        "name": "Forbes — Innovation",
-        "url": "https://www.forbes.com/sites/delltechnologies/2026/12/08/2027-tech-predictions-welcome-to-the-age-of-agentic-governance/",
-        "publishedDate": "2026-12-08"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "content_6b172e8bc1c73be01d409492",
-      "category": "research",
-      "headline": "WWE's Next Premium Live Event Is On Saturday, But American Fans Will Need An Alarm Clock To Watch It",
-      "source": {
-        "name": "Forbes — Innovation",
-        "url": "https://www.forbes.com/sites/brianmazique/2026/12/07/wwes-next-premium-live-event-is-on-saturday-but-american-fans-will-need-an-alarm-clock-to-watch-it/",
-        "publishedDate": "2026-12-08"
       },
       "traceToAnchors": []
     }

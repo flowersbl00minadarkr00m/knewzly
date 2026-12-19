@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T11:24:08.438Z",
+  "lastUpdated": "2026-12-19T16:26:20.845Z",
   "freshnessState": "fresh",
   "stories": [
     {
@@ -20,6 +20,28 @@
       "source": {
         "name": "Forbes — Innovation",
         "url": "https://www.forbes.com/sites/lanceeliot/2026/12/19/how-the-famed-attention-is-all-you-need-breakthrough-turned-ai-chatbots-into-a-huge-bonanza/",
+        "publishedDate": "2026-12-19"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://www.theverge.com/?p=1059120",
+      "category": "models",
+      "headline": "The year AI got better, and the backlash got worse",
+      "source": {
+        "name": "The Verge — Artificial Intelligence",
+        "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+        "publishedDate": "2026-12-19"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "content_6b25758b844f1ff5d26cf0e0",
+      "category": "models",
+      "headline": "Mistral’s NemoChonks Open Models Are Now The Strongest Outside China",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/sites/timkeary/2026/12/19/mistrals-nemochonks-open-models-are-now-the-strongest-outside-china/",
         "publishedDate": "2026-12-19"
       },
       "traceToAnchors": []
@@ -636,28 +658,6 @@
       "source": {
         "name": "Hugging Face — Blog",
         "url": "https://huggingface.co/blog/hf-s3ream",
-        "publishedDate": "2026-12-11"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "category": "compute-energy",
-      "headline": "Easing power grid congestion",
-      "source": {
-        "name": "Google DeepMind — Blog",
-        "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-        "publishedDate": "2026-12-11"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://www.theverge.com/?p=1055315",
-      "category": "models",
-      "headline": "Google’s SynthID Detector is checking for C2PA metadata now",
-      "source": {
-        "name": "The Verge — Artificial Intelligence",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
         "publishedDate": "2026-12-11"
       },
       "traceToAnchors": []

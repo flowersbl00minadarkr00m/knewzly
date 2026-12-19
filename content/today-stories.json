@@ -1,7 +1,29 @@
 {
-  "lastUpdated": "2026-12-19T03:38:40.060Z",
+  "lastUpdated": "2026-12-19T11:24:08.438Z",
   "freshnessState": "fresh",
   "stories": [
+    {
+      "id": "content_6b250ce45cda77a184062300",
+      "category": "safety-governance",
+      "headline": "Four States Sue Anthropic, OpenAI And Others To Halt “High-Risk” AI. Here’s The Legal Case",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/sites/anishasircar/2026/12/19/four-states-sue-anthropic-openai-and-others-to-halt-high-risk-ai-heres-the-legal-case/",
+        "publishedDate": "2026-12-19"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "content_6b260f63149a3653a3b59a95",
+      "category": "safety-governance",
+      "headline": "How The Famed ‘Attention Is All You Need’ Breakthrough Turned AI Chatbots Into A Huge Bonanza",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/sites/lanceeliot/2026/12/19/how-the-famed-attention-is-all-you-need-breakthrough-turned-ai-chatbots-into-a-huge-bonanza/",
+        "publishedDate": "2026-12-19"
+      },
+      "traceToAnchors": []
+    },
     {
       "id": "https://www.theverge.com/?p=1058774",
       "category": "research",
@@ -637,28 +659,6 @@
         "name": "The Verge — Artificial Intelligence",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
         "publishedDate": "2026-12-11"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://www.theverge.com/?p=1053977",
-      "category": "models",
-      "headline": "Google’s new Gemini transcription models are built right into the app",
-      "source": {
-        "name": "The Verge — Artificial Intelligence",
-        "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-        "publishedDate": "2026-12-10"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://tldr.tech/ai/2026-12-10",
-      "category": "models",
-      "headline": "Claude Explore 🤖, Midjourney v9 🖼️, Gemini agents 🌐",
-      "source": {
-        "name": "TLDR AI",
-        "url": "https://tldr.tech/ai/2026-12-10",
-        "publishedDate": "2026-12-10"
       },
       "traceToAnchors": []
     }

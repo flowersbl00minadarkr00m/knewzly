@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T21:30:54.092Z",
+  "lastUpdated": "2026-12-19T03:38:40.060Z",
   "freshnessState": "fresh",
   "stories": [
     {
@@ -75,6 +75,17 @@
       "source": {
         "name": "Forbes — Innovation",
         "url": "https://www.forbes.com/sites/erikkain/2026/12/18/what-to-watch-this-weekend-new-shows-and-movies-to-stream-on-netflix-hulu-prime-video-apple-tv-and-more/",
+        "publishedDate": "2026-12-18"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "content_6b254eac22261a19d8892c17",
+      "category": "ai-lifecycle",
+      "headline": "Why Researchers Are Bringing Agentic AI To The Deskside",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/sites/delltechnologies/2026/12/18/why-researchers-are-bringing-agentic-ai-to-the-deskside/",
         "publishedDate": "2026-12-18"
       },
       "traceToAnchors": []
@@ -647,17 +658,6 @@
       "source": {
         "name": "TLDR AI",
         "url": "https://tldr.tech/ai/2026-12-10",
-        "publishedDate": "2026-12-10"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "content_6b1b0d5bca1903c9bb2dcb7b",
-      "category": "ai-lifecycle",
-      "headline": "Synopsys Brings Agentic AI To The Physics Of Chip Manufacturing",
-      "source": {
-        "name": "Forbes — Innovation",
-        "url": "https://www.forbes.com/sites/marcochiappetta/2026/12/10/synopsys-brings-agentic-ai-to-the-physics-of-chip-manufacturing/",
         "publishedDate": "2026-12-10"
       },
       "traceToAnchors": []

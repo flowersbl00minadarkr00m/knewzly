@@ -1,7 +1,29 @@
 {
-  "lastUpdated": "2026-12-20T11:31:05.412Z",
+  "lastUpdated": "2026-12-20T21:00:17.209Z",
   "freshnessState": "fresh",
   "stories": [
+    {
+      "id": "content_6b259586f0a2286a71d11b47",
+      "category": "models",
+      "headline": "What To Watch This Weekend: New Shows And Movies To Stream On Netflix, Hulu, Prime Video, Apple TV And More",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/sites/erikkain/2026/12/20/what-to-watch-this-weekend-new-shows-and-movies-to-stream-on-netflix-hulu-prime-video-apple-tv-and-more/",
+        "publishedDate": "2026-12-20"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://www.theneurondaily.com/p/your-ai-coworker-is-getting-faster",
+      "category": "models",
+      "headline": "😺 Your AI coworker is getting faster",
+      "source": {
+        "name": "The Neuron",
+        "url": "https://www.theneurondaily.com/p/your-ai-coworker-is-getting-faster",
+        "publishedDate": "2026-12-20"
+      },
+      "traceToAnchors": []
+    },
     {
       "id": "content_6b250ce45cda77a184062300",
       "category": "safety-governance",
@@ -119,17 +141,6 @@
       "source": {
         "name": "Hugging Face — Blog",
         "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-        "publishedDate": "2026-12-18"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "content_6b259586f0a2286a71d11b47",
-      "category": "models",
-      "headline": "What To Watch This Weekend: New Shows And Movies To Stream On Netflix, Hulu, Prime Video, Apple TV And More",
-      "source": {
-        "name": "Forbes — Innovation",
-        "url": "https://www.forbes.com/sites/erikkain/2026/12/18/what-to-watch-this-weekend-new-shows-and-movies-to-stream-on-netflix-hulu-prime-video-apple-tv-and-more/",
         "publishedDate": "2026-12-18"
       },
       "traceToAnchors": []
@@ -647,17 +658,6 @@
       "source": {
         "name": "Forbes — Innovation",
         "url": "https://www.forbes.com/sites/melissacristinamarquez/2026/12/11/are-we-teaching-children-to-fear-sharks-new-research-raises-important-questions/",
-        "publishedDate": "2026-12-11"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "content_6b1ac553c394145acaf282eb",
-      "category": "research",
-      "headline": "While AI Grabs Deal Headlines, The Biggest Opportunity May Be In The Energy Sector",
-      "source": {
-        "name": "Forbes — Innovation",
-        "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/11/while-ai-grabs-deal-headlines-the-biggest-opportunity-may-be-in-the-energy-sector/",
         "publishedDate": "2026-12-11"
       },
       "traceToAnchors": []

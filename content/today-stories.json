@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T20:49:07.730Z",
+  "lastUpdated": "2026-12-20T03:22:20.369Z",
   "freshnessState": "fresh",
   "stories": [
     {
@@ -42,6 +42,17 @@
       "source": {
         "name": "Forbes — Innovation",
         "url": "https://www.forbes.com/sites/timkeary/2026/12/19/mistrals-nemochonks-open-models-are-now-the-strongest-outside-china/",
+        "publishedDate": "2026-12-19"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "content_6b26f9b7f0a2286a71d11b85",
+      "category": "ai-lifecycle",
+      "headline": "Desert Island Simulation Unveils A Step Change In Agentic Autonomy",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/sites/johnwerner/2026/12/19/desert-island-simulation-unveils-a-step-change-in-agentic-autonomy/",
         "publishedDate": "2026-12-19"
       },
       "traceToAnchors": []
@@ -647,17 +658,6 @@
       "source": {
         "name": "Forbes — Innovation",
         "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/11/while-ai-grabs-deal-headlines-the-biggest-opportunity-may-be-in-the-energy-sector/",
-        "publishedDate": "2026-12-11"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://huggingface.co/blog/hf-s3ream",
-      "category": "safety-governance",
-      "headline": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-      "source": {
-        "name": "Hugging Face — Blog",
-        "url": "https://huggingface.co/blog/hf-s3ream",
         "publishedDate": "2026-12-11"
       },
       "traceToAnchors": []

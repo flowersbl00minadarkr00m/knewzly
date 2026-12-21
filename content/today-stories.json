@@ -1,7 +1,51 @@
 {
-  "lastUpdated": "2026-12-21T03:43:02.187Z",
+  "lastUpdated": "2026-12-21T14:01:57.337Z",
   "freshnessState": "fresh",
   "stories": [
+    {
+      "id": "6b1b09b9c334233a99274b40",
+      "category": "compute-energy",
+      "headline": "Why People Hate Data Centers This Time Around",
+      "source": {
+        "name": "Wired — Artificial Intelligence",
+        "url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+        "publishedDate": "2026-12-21"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "6afc8c857073e76a25272b7e",
+      "category": "ai-lifecycle",
+      "headline": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+      "source": {
+        "name": "Wired — Artificial Intelligence",
+        "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
+        "publishedDate": "2026-12-21"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://www.theneurondaily.com/p/anthropic-limits-claudes-help-building-ai-for-others",
+      "category": "models",
+      "headline": "😺 Anthropic limits Claude’s help building AI (for Others)",
+      "source": {
+        "name": "The Neuron",
+        "url": "https://www.theneurondaily.com/p/anthropic-limits-claudes-help-building-ai-for-others",
+        "publishedDate": "2026-12-21"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "content_6b257b68844f1ff5d26cf0e5",
+      "category": "ai-lifecycle",
+      "headline": "The Future Of Agentic AI In Small Business Starts With The Work Nobody Owns",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/21/the-future-of-agentic-ai-in-small-business-starts-with-the-work-nobody-owns/",
+        "publishedDate": "2026-12-21"
+      },
+      "traceToAnchors": []
+    },
     {
       "id": "content_6b259586f0a2286a71d11b47",
       "category": "models",
@@ -614,50 +658,6 @@
       "source": {
         "name": "The Verge — Artificial Intelligence",
         "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
-        "publishedDate": "2026-12-11"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://www.theneurondaily.com/p/google-meta-aim-ai-at-disease",
-      "category": "models",
-      "headline": "😺 Google, Meta aim AI at disease",
-      "source": {
-        "name": "The Neuron",
-        "url": "https://www.theneurondaily.com/p/google-meta-aim-ai-at-disease",
-        "publishedDate": "2026-12-11"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "content_6b1ac76e1c0859b762037501",
-      "category": "safety-governance",
-      "headline": "Why Your AI Agents Need A Penalty Box, Not A Kill Switch",
-      "source": {
-        "name": "Forbes — Innovation",
-        "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/11/why-your-ai-agents-need-a-penalty-box-not-a-kill-switch/",
-        "publishedDate": "2026-12-11"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "content_6b1ac63d0db95c5d010e55c1",
-      "category": "ai-lifecycle",
-      "headline": "The Question I Ask Before Anyone Builds A Mobile App",
-      "source": {
-        "name": "Forbes — Innovation",
-        "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/11/the-question-i-ask-before-anyone-builds-a-mobile-app/",
-        "publishedDate": "2026-12-11"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "content_6af3ae2c23ef39b62cea842f",
-      "category": "research",
-      "headline": "Are We Teaching Children To Fear Sharks? New Research Raises Important Questions",
-      "source": {
-        "name": "Forbes — Innovation",
-        "url": "https://www.forbes.com/sites/melissacristinamarquez/2026/12/11/are-we-teaching-children-to-fear-sharks-new-research-raises-important-questions/",
         "publishedDate": "2026-12-11"
       },
       "traceToAnchors": []

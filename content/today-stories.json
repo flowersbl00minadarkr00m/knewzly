@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T14:01:57.337Z",
+  "lastUpdated": "2026-12-21T23:58:40.383Z",
   "freshnessState": "fresh",
   "stories": [
     {
@@ -42,6 +42,83 @@
       "source": {
         "name": "Forbes — Innovation",
         "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/21/the-future-of-agentic-ai-in-small-business-starts-with-the-work-nobody-owns/",
+        "publishedDate": "2026-12-21"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://openai.com/index/gpt-ada-physics",
+      "category": "models",
+      "headline": "GPT-Ada helps physicists make progress on decades-old problems",
+      "source": {
+        "name": "OpenAI — News",
+        "url": "https://openai.com/index/gpt-ada-physics",
+        "publishedDate": "2026-12-21"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "category": "models",
+      "headline": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "source": {
+        "name": "OpenAI — News",
+        "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+        "publishedDate": "2026-12-21"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://www.theverge.com/?p=1060317",
+      "category": "models",
+      "headline": "Anthropic debuts new models with controversial restrictions on AI research",
+      "source": {
+        "name": "The Verge — Artificial Intelligence",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+        "publishedDate": "2026-12-21"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "6b29684d38c23f333067acca",
+      "category": "research",
+      "headline": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+      "source": {
+        "name": "Wired — Artificial Intelligence",
+        "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+        "publishedDate": "2026-12-21"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://tldr.tech/ai/2026-12-21",
+      "category": "models",
+      "headline": "Gemini Helium ⚡, Muse Glimmer 1.5 💻, GPT-Live-1.2 🎥",
+      "source": {
+        "name": "TLDR AI",
+        "url": "https://tldr.tech/ai/2026-12-21",
+        "publishedDate": "2026-12-21"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "category": "models",
+      "headline": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "source": {
+        "name": "Hugging Face — Blog",
+        "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+        "publishedDate": "2026-12-21"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "category": "ai-lifecycle",
+      "headline": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "source": {
+        "name": "Hugging Face — Blog",
+        "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
         "publishedDate": "2026-12-21"
       },
       "traceToAnchors": []
@@ -582,83 +659,6 @@
         "name": "NVIDIA — Technical Blog",
         "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
         "publishedDate": "2026-12-15"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "content_6b1ae60f46aa9320add1fe23",
-      "category": "models",
-      "headline": "How Security Can Keep Up With AI Agents Moving Faster Than Ever",
-      "source": {
-        "name": "Forbes — Innovation",
-        "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/14/how-security-can-keep-up-with-ai-agents-moving-faster-than-ever/",
-        "publishedDate": "2026-12-14"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://www.theverge.com/?p=1055733",
-      "category": "models",
-      "headline": "Gemini AI is getting a Muse-like agentic makeover",
-      "source": {
-        "name": "The Verge — Artificial Intelligence",
-        "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
-        "publishedDate": "2026-12-14"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "6b2001264618bbb54e303802",
-      "category": "models",
-      "headline": "Google Takes on Meta’s Muse With Gemini Agent",
-      "source": {
-        "name": "Wired — Artificial Intelligence",
-        "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
-        "publishedDate": "2026-12-14"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://developer.nvidia.com/blog/?p=126460",
-      "category": "ai-lifecycle",
-      "headline": "Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt",
-      "source": {
-        "name": "NVIDIA — Technical Blog",
-        "url": "https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/",
-        "publishedDate": "2026-12-14"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "content_6b1933c87c80cff3de34ac26",
-      "category": "models",
-      "headline": "Geminid Meteor Shower Peaks This Weekend—Here’s The Best Times To Look",
-      "source": {
-        "name": "Forbes — Innovation",
-        "url": "https://www.forbes.com/sites/jamiecartereurope/2026/12/12/geminid-meteor-shower-peaks-this-weekend-heres-the-best-times-to-look/",
-        "publishedDate": "2026-12-12"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "content_6b1db7a7884071caa18e4939",
-      "category": "safety-governance",
-      "headline": "Getting ChatGPT And Other AI Chatbots To Be Emotionally Calm And Generate Level-Headed Responses",
-      "source": {
-        "name": "Forbes — Innovation",
-        "url": "https://www.forbes.com/sites/lanceeliot/2026/12/12/getting-chatgpt-and-other-ai-chatbots-to-be-emotionally-calm-and-generate-level-headed-responses/",
-        "publishedDate": "2026-12-12"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://www.theverge.com/?p=1053803",
-      "category": "models",
-      "headline": "Meta’s Muse Charm is a little too cute",
-      "source": {
-        "name": "The Verge — Artificial Intelligence",
-        "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
-        "publishedDate": "2026-12-11"
       },
       "traceToAnchors": []
     }

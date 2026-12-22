@@ -1,7 +1,84 @@
 {
-  "lastUpdated": "2026-12-22T06:03:13.809Z",
+  "lastUpdated": "2026-12-22T18:39:48.240Z",
   "freshnessState": "fresh",
   "stories": [
+    {
+      "id": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "category": "safety-governance",
+      "headline": "Bringing real-time security oversight to AI agents",
+      "source": {
+        "name": "Google DeepMind — Blog",
+        "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+        "publishedDate": "2026-12-22"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://www.theverge.com/?p=1060907",
+      "category": "ai-lifecycle",
+      "headline": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "source": {
+        "name": "The Verge — Artificial Intelligence",
+        "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+        "publishedDate": "2026-12-22"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://www.theverge.com/?p=1060822",
+      "category": "models",
+      "headline": "Meta Muses can now talk to each other",
+      "source": {
+        "name": "The Verge — Artificial Intelligence",
+        "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+        "publishedDate": "2026-12-22"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://tldr.tech/ai/2026-12-22",
+      "category": "models",
+      "headline": "Opus 5.6 🚀, OpenAI Voyager 🔒, GPT-6.2 Cyber 🔐",
+      "source": {
+        "name": "TLDR AI",
+        "url": "https://tldr.tech/ai/2026-12-22",
+        "publishedDate": "2026-12-22"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://www.theneurondaily.com/p/current-november-19-2026-template-duplicate-dont-replace-be49814d43b43f78",
+      "category": "safety-governance",
+      "headline": "😺 OpenAI's AI agents threw a wedding instead of fixing bugs",
+      "source": {
+        "name": "The Neuron",
+        "url": "https://www.theneurondaily.com/p/current-november-19-2026-template-duplicate-dont-replace-be49814d43b43f78",
+        "publishedDate": "2026-12-22"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "content_6b2aacabceebf1dc191fa528",
+      "category": "models",
+      "headline": "How Lowe’s Is Turning AI Into Better Customer Conversations",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/sites/peterhigh/2026/12/22/how-lowes-is-turning-ai-into-better-customer-conversations/",
+        "publishedDate": "2026-12-22"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "content_6b2aa138a03d2854c78c89da",
+      "category": "ai-lifecycle",
+      "headline": "Samsung CEO TM Roh Promises ‘Quiet’ Agentic AI For 2027 TVs Ahead Of CES",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/sites/davidphelan/2026/12/22/samsung-ceo-tm-roh-promises-quiet-agentic-ai-for-2027-tvs-ahead-of-ces/",
+        "publishedDate": "2026-12-22"
+      },
+      "traceToAnchors": []
+    },
     {
       "id": "6b1b09b9c334233a99274b40",
       "category": "compute-energy",
@@ -581,83 +658,6 @@
       "source": {
         "name": "Forbes — Innovation",
         "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/15/how-leaders-can-prepare-their-enterprises-for-agentic-ai/",
-        "publishedDate": "2026-12-15"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "content_6b1c5922884071caa18e48fa",
-      "category": "research",
-      "headline": "The Next AI Bottleneck: Why Smarter Agents Won’t Fix Siloed Organizations",
-      "source": {
-        "name": "Forbes — Innovation",
-        "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/15/the-next-ai-bottleneck-why-smarter-agents-wont-fix-siloed-organizations/",
-        "publishedDate": "2026-12-15"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "content_6b1c55d5266b09651b70482a",
-      "category": "ai-lifecycle",
-      "headline": "Don't Make Robotic Process Automation The Foundation Of Agentic AI Transformation",
-      "source": {
-        "name": "Forbes — Innovation",
-        "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/15/dont-make-robotic-process-automation-the-foundation-of-agentic-ai-transformation/",
-        "publishedDate": "2026-12-15"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "category": "models",
-      "headline": "How Gemini 4 is helping scientists accelerate their research",
-      "source": {
-        "name": "Google DeepMind — Blog",
-        "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-        "publishedDate": "2026-12-15"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://www.theverge.com/?p=1056741",
-      "category": "models",
-      "headline": "Google’s Lyria 4 lays out a song’s structure before generating it",
-      "source": {
-        "name": "The Verge — Artificial Intelligence",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
-        "publishedDate": "2026-12-15"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "category": "research",
-      "headline": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "source": {
-        "name": "Hugging Face — Blog",
-        "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-        "publishedDate": "2026-12-15"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://huggingface.co/blog/ibm-research/rad-tfm",
-      "category": "ai-lifecycle",
-      "headline": "Building Robust and Domain-Adapted Tabular Foundation Models",
-      "source": {
-        "name": "Hugging Face — Blog",
-        "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-        "publishedDate": "2026-12-15"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://developer.nvidia.com/blog/?p=126405",
-      "category": "ai-lifecycle",
-      "headline": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
-      "source": {
-        "name": "NVIDIA — Technical Blog",
-        "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
         "publishedDate": "2026-12-15"
       },
       "traceToAnchors": []

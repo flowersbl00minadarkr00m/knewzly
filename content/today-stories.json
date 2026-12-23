@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T18:39:48.240Z",
+  "lastUpdated": "2026-12-23T04:33:13.376Z",
   "freshnessState": "fresh",
   "stories": [
     {
@@ -75,6 +75,39 @@
       "source": {
         "name": "Forbes — Innovation",
         "url": "https://www.forbes.com/sites/davidphelan/2026/12/22/samsung-ceo-tm-roh-promises-quiet-agentic-ai-for-2027-tvs-ahead-of-ces/",
+        "publishedDate": "2026-12-22"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://openai.com/index/openai-safety-cases-update",
+      "category": "safety-governance",
+      "headline": "An update on OpenAI’s approach to safety cases",
+      "source": {
+        "name": "OpenAI — News",
+        "url": "https://openai.com/index/openai-safety-cases-update",
+        "publishedDate": "2026-12-22"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "content_6b2afd14d6fda51d13481167",
+      "category": "research",
+      "headline": "The Legend Of Zelda Movie Trailer Just Made One Switch 2 Game Spike Again, Even Without A New Nintendo Announcement",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/sites/brianmazique/2026/12/22/the-legend-of-zelda-movie-trailer-just-made-one-switch-2-game-spike-again-even-without-a-new-nintendo-announcement/",
+        "publishedDate": "2026-12-22"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "content_6b2ae81275615993a95767bf",
+      "category": "research",
+      "headline": "Nintendo Just Dropped The First Live-Action Legend Of Zelda Trailer, And Miyamoto Ended The Broadcast With A Heartbreaking Tribute To One Of Its Stars",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/sites/brianmazique/2026/12/22/nintendo-just-dropped-the-first-live-action-legend-of-zelda-trailer-and-miyamoto-ended-the-broadcast-with-a-heartbreaking-tribute-to-one-of-its-stars/",
         "publishedDate": "2026-12-22"
       },
       "traceToAnchors": []
@@ -626,39 +659,6 @@
         "name": "Wired — Artificial Intelligence",
         "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
         "publishedDate": "2026-12-16"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "content_6b22bf95f8d35142121178ae",
-      "category": "models",
-      "headline": "The Agentic AI Cyber Threat: What Measures Every Business Must Take",
-      "source": {
-        "name": "Forbes — Innovation",
-        "url": "https://www.forbes.com/sites/chuckbrooks/2026/12/16/the-agentic-ai-cyber-threat-what-measures-every-business-must-take/",
-        "publishedDate": "2026-12-16"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "content_6b205539f0080cb50ca1ee02",
-      "category": "models",
-      "headline": "Designing Better Digital Experiences In The Age Of Agentic AI",
-      "source": {
-        "name": "Forbes — Innovation",
-        "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/15/designing-better-digital-experiences-in-the-age-of-agentic-ai/",
-        "publishedDate": "2026-12-15"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "content_6b1c59e0884071caa18e48fc",
-      "category": "ai-lifecycle",
-      "headline": "How Leaders Can Prepare Their Enterprises For Agentic AI",
-      "source": {
-        "name": "Forbes — Innovation",
-        "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/15/how-leaders-can-prepare-their-enterprises-for-agentic-ai/",
-        "publishedDate": "2026-12-15"
       },
       "traceToAnchors": []
     }

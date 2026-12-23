@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T12:59:46.288Z",
+  "lastUpdated": "2026-12-23T22:30:06.139Z",
   "freshnessState": "fresh",
   "stories": [
     {
@@ -31,6 +31,39 @@
       "source": {
         "name": "Forbes — Innovation",
         "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/23/ais-next-breakthrough-may-be-doing-more-with-less/",
+        "publishedDate": "2026-12-23"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://www.theverge.com/?p=1062107",
+      "category": "models",
+      "headline": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "source": {
+        "name": "The Verge — Artificial Intelligence",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+        "publishedDate": "2026-12-23"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://tldr.tech/ai/2026-12-23",
+      "category": "models",
+      "headline": "METR’s Anthropic report 📝, Mistral Discovery 🔬, Devin on iPhone 📱, agent oversight gaps 🔐",
+      "source": {
+        "name": "TLDR AI",
+        "url": "https://tldr.tech/ai/2026-12-23",
+        "publishedDate": "2026-12-23"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "content_6a4e596cab6cb084398bfe95",
+      "category": "compute-energy",
+      "headline": "What Is A Data Center And Why Are Tech Companies Investing Billions In Them?",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/sites/technology/article/what-is-a-data-center/",
         "publishedDate": "2026-12-23"
       },
       "traceToAnchors": []
@@ -625,39 +658,6 @@
       "source": {
         "name": "The Neuron",
         "url": "https://www.theneurondaily.com/p/anthropic-has-43-000-ai-agents-at-work",
-        "publishedDate": "2026-12-16"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "content_6b22b8228baece9ef347be52",
-      "category": "models",
-      "headline": "AI Agents Can Move Money Faster Than Companies Can Recover It",
-      "source": {
-        "name": "Forbes — Innovation",
-        "url": "https://www.forbes.com/sites/jeffgapusan/2026/12/16/ai-agents-can-move-money-faster-than-companies-can-recover-it/",
-        "publishedDate": "2026-12-16"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-      "category": "safety-governance",
-      "headline": "Hugging Face Memo Series",
-      "source": {
-        "name": "Hugging Face — Blog",
-        "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-        "publishedDate": "2026-12-16"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://developer.nvidia.com/blog/?p=126543",
-      "category": "ai-lifecycle",
-      "headline": "Streaming Market Data at Scale with NVIDIA Holoscan Finance",
-      "source": {
-        "name": "NVIDIA — Technical Blog",
-        "url": "https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/",
         "publishedDate": "2026-12-16"
       },
       "traceToAnchors": []

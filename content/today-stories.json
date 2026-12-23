@@ -1,7 +1,40 @@
 {
-  "lastUpdated": "2026-12-23T04:33:13.376Z",
+  "lastUpdated": "2026-12-23T12:59:46.288Z",
   "freshnessState": "fresh",
   "stories": [
+    {
+      "id": "https://www.theneurondaily.com/p/200-ai-agents-built-a-model",
+      "category": "safety-governance",
+      "headline": "😺 200 AI agents built a model without training it",
+      "source": {
+        "name": "The Neuron",
+        "url": "https://www.theneurondaily.com/p/200-ai-agents-built-a-model",
+        "publishedDate": "2026-12-23"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "content_6b2abb04a03d2854c78c89df",
+      "category": "safety-governance",
+      "headline": "AI Agents: Oversight Lessons From 2026, And What Comes Next",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/23/ai-agents-oversight-lessons-from-2026-and-what-comes-next/",
+        "publishedDate": "2026-12-23"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "content_6b2ab6a7ceebf1dc191fa52b",
+      "category": "research",
+      "headline": "AI's Next Breakthrough May Be Doing More With Less",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/23/ais-next-breakthrough-may-be-doing-more-with-less/",
+        "publishedDate": "2026-12-23"
+      },
+      "traceToAnchors": []
+    },
     {
       "id": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
       "category": "safety-governance",
@@ -625,39 +658,6 @@
       "source": {
         "name": "NVIDIA — Technical Blog",
         "url": "https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/",
-        "publishedDate": "2026-12-16"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://developer.nvidia.com/blog/?p=126603",
-      "category": "ai-lifecycle",
-      "headline": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
-      "source": {
-        "name": "NVIDIA — Technical Blog",
-        "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/",
-        "publishedDate": "2026-12-16"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://developer.nvidia.com/blog/?p=126466",
-      "category": "ai-lifecycle",
-      "headline": "Build Your Next AI Project Using Open Models on NVIDIA Jetson",
-      "source": {
-        "name": "NVIDIA — Technical Blog",
-        "url": "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/",
-        "publishedDate": "2026-12-16"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "6b204a1904502a379de2c46a",
-      "category": "safety-governance",
-      "headline": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
-      "source": {
-        "name": "Wired — Artificial Intelligence",
-        "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
         "publishedDate": "2026-12-16"
       },
       "traceToAnchors": []

@@ -1,7 +1,18 @@
 {
-  "lastUpdated": "2026-12-24T13:07:18.499Z",
+  "lastUpdated": "2026-12-24T22:26:17.476Z",
   "freshnessState": "fresh",
   "stories": [
+    {
+      "id": "content_6b2d746e554dfee8598dfaeb",
+      "category": "models",
+      "headline": "What To Watch Christmas Weekend: New Shows And Movies To Stream On Netflix, Hulu, Prime Video, Apple TV And More",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/sites/erikkain/2026/12/24/what-to-watch-christmas-weekend-new-shows-and-movies-to-stream-on-netflix-hulu-prime-video-apple-tv-and-more/",
+        "publishedDate": "2026-12-24"
+      },
+      "traceToAnchors": []
+    },
     {
       "id": "https://www.theneurondaily.com/p/200-ai-agents-built-a-model",
       "category": "safety-governance",
@@ -647,17 +658,6 @@
       "source": {
         "name": "TLDR AI",
         "url": "https://tldr.tech/ai/2026-12-16",
-        "publishedDate": "2026-12-16"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://www.theneurondaily.com/p/anthropic-has-43-000-ai-agents-at-work",
-      "category": "models",
-      "headline": "😺 Anthropic has 43,000 AI agents at work",
-      "source": {
-        "name": "The Neuron",
-        "url": "https://www.theneurondaily.com/p/anthropic-has-43-000-ai-agents-at-work",
         "publishedDate": "2026-12-16"
       },
       "traceToAnchors": []

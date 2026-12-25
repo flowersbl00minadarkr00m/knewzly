@@ -1,7 +1,18 @@
 {
-  "lastUpdated": "2026-12-25T12:57:46.159Z",
+  "lastUpdated": "2026-12-25T22:24:57.757Z",
   "freshnessState": "fresh",
   "stories": [
+    {
+      "id": "https://tldr.tech/ai/2026-12-25",
+      "category": "models",
+      "headline": "Grok 1.8 details 🤖, Anthropic bio collabs 🧬, Pangram 4.2 ✍️",
+      "source": {
+        "name": "TLDR AI",
+        "url": "https://tldr.tech/ai/2026-12-25",
+        "publishedDate": "2026-12-25"
+      },
+      "traceToAnchors": []
+    },
     {
       "id": "content_6b2d746e554dfee8598dfaeb",
       "category": "models",
@@ -647,17 +658,6 @@
       "source": {
         "name": "Wired — Artificial Intelligence",
         "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
-        "publishedDate": "2026-12-16"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://tldr.tech/ai/2026-12-16",
-      "category": "models",
-      "headline": "Gemini Decision 2 🧠, Lyria 4 🎵, Beal proof 🧮",
-      "source": {
-        "name": "TLDR AI",
-        "url": "https://tldr.tech/ai/2026-12-16",
         "publishedDate": "2026-12-16"
       },
       "traceToAnchors": []

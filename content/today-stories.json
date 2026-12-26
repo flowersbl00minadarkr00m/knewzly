@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T22:24:57.757Z",
+  "lastUpdated": "2026-12-26T04:18:43.267Z",
   "freshnessState": "fresh",
   "stories": [
     {
@@ -9,6 +9,17 @@
       "source": {
         "name": "TLDR AI",
         "url": "https://tldr.tech/ai/2026-12-25",
+        "publishedDate": "2026-12-25"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "content_6b2efe03d588cfbb6c3878c2",
+      "category": "research",
+      "headline": "50 Cent Says He Got His Hands On A Decade Of Floyd Mayweather Footage — And The Christmas Trailer For ‘THE GOAT’ Is Just The First Look",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/sites/brianmazique/2026/12/25/50-cent-says-he-got-his-hands-on-a-decade-of-floyd-mayweather-footage---and-the-christmas-trailer-for-the-goat-is-just-the-first-look/",
         "publishedDate": "2026-12-25"
       },
       "traceToAnchors": []
@@ -647,17 +658,6 @@
       "source": {
         "name": "The Verge — Artificial Intelligence",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-        "publishedDate": "2026-12-16"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "6b1af6c8995df94efb06d52a",
-      "category": "ai-lifecycle",
-      "headline": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
-      "source": {
-        "name": "Wired — Artificial Intelligence",
-        "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
         "publishedDate": "2026-12-16"
       },
       "traceToAnchors": []

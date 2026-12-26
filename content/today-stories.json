@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T12:18:46.017Z",
+  "lastUpdated": "2026-12-26T21:18:31.924Z",
   "freshnessState": "fresh",
   "stories": [
     {
@@ -9,6 +9,17 @@
       "source": {
         "name": "Wired — Artificial Intelligence",
         "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+        "publishedDate": "2026-12-26"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "content_6b2d746e554dfee8598dfaeb",
+      "category": "models",
+      "headline": "What To Watch This Weekend: New Shows And Movies To Stream On Netflix, Hulu, Prime Video, Apple TV And More",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/sites/erikkain/2026/12/26/what-to-watch-christmas-weekend-new-shows-and-movies-to-stream-on-netflix-hulu-prime-video-apple-tv-and-more/",
         "publishedDate": "2026-12-26"
       },
       "traceToAnchors": []
@@ -32,17 +43,6 @@
         "name": "Forbes — Innovation",
         "url": "https://www.forbes.com/sites/brianmazique/2026/12/25/50-cent-says-he-got-his-hands-on-a-decade-of-floyd-mayweather-footage---and-the-christmas-trailer-for-the-goat-is-just-the-first-look/",
         "publishedDate": "2026-12-25"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "content_6b2d746e554dfee8598dfaeb",
-      "category": "models",
-      "headline": "What To Watch Christmas Weekend: New Shows And Movies To Stream On Netflix, Hulu, Prime Video, Apple TV And More",
-      "source": {
-        "name": "Forbes — Innovation",
-        "url": "https://www.forbes.com/sites/erikkain/2026/12/24/what-to-watch-christmas-weekend-new-shows-and-movies-to-stream-on-netflix-hulu-prime-video-apple-tv-and-more/",
-        "publishedDate": "2026-12-24"
       },
       "traceToAnchors": []
     },

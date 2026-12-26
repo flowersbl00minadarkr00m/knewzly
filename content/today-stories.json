@@ -1,7 +1,18 @@
 {
-  "lastUpdated": "2026-12-26T04:18:43.267Z",
+  "lastUpdated": "2026-12-26T12:18:46.017Z",
   "freshnessState": "fresh",
   "stories": [
+    {
+      "id": "6b2079662b4f72f4b90bcb23",
+      "category": "models",
+      "headline": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "source": {
+        "name": "Wired — Artificial Intelligence",
+        "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+        "publishedDate": "2026-12-26"
+      },
+      "traceToAnchors": []
+    },
     {
       "id": "https://tldr.tech/ai/2026-12-25",
       "category": "models",
@@ -647,17 +658,6 @@
       "source": {
         "name": "The Verge — Artificial Intelligence",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-        "publishedDate": "2026-12-16"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://www.theverge.com/?p=1057321",
-      "category": "safety-governance",
-      "headline": "OpenAI thinks AI agents need to get simpler",
-      "source": {
-        "name": "The Verge — Artificial Intelligence",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
         "publishedDate": "2026-12-16"
       },
       "traceToAnchors": []

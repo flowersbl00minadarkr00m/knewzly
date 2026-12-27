@@ -1,7 +1,18 @@
 {
-  "lastUpdated": "2026-12-26T21:18:31.924Z",
+  "lastUpdated": "2026-12-27T03:58:00.482Z",
   "freshnessState": "fresh",
   "stories": [
+    {
+      "id": "content_6b306b3f35fd67a885a4f3e4",
+      "category": "research",
+      "headline": "Cédric Doumbé Saw One Thing Inside The Ring After Knocking Out Jake Paul That Proved How Little Respect He Got",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/sites/brianmazique/2026/12/26/cdric-doumb-saw-one-thing-inside-the-ring-after-knocking-out-jake-paul-that-proved-how-little-respect-he-got/",
+        "publishedDate": "2026-12-27"
+      },
+      "traceToAnchors": []
+    },
     {
       "id": "6b2079662b4f72f4b90bcb23",
       "category": "models",
@@ -647,17 +658,6 @@
       "source": {
         "name": "Google DeepMind — Blog",
         "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-        "publishedDate": "2026-12-16"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://www.theverge.com/?p=1057612",
-      "category": "models",
-      "headline": "You can talk to Muse on Meta’s AI smart glasses now",
-      "source": {
-        "name": "The Verge — Artificial Intelligence",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
         "publishedDate": "2026-12-16"
       },
       "traceToAnchors": []

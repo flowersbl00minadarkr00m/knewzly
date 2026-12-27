@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T03:58:00.482Z",
+  "lastUpdated": "2026-12-27T12:33:21.099Z",
   "freshnessState": "fresh",
   "stories": [
     {
@@ -9,6 +9,17 @@
       "source": {
         "name": "Forbes — Innovation",
         "url": "https://www.forbes.com/sites/brianmazique/2026/12/26/cdric-doumb-saw-one-thing-inside-the-ring-after-knocking-out-jake-paul-that-proved-how-little-respect-he-got/",
+        "publishedDate": "2026-12-27"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "content_6b2c58efd6fda51d134811a6",
+      "category": "models",
+      "headline": "Would You Ride Backward For More Range? British PRISM EV Bets You Will",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/sites/jamesmorris/2026/12/27/would-you-ride-backward-for-more-range-british-prism-ev-bets-you-will/",
         "publishedDate": "2026-12-27"
       },
       "traceToAnchors": []
@@ -647,17 +658,6 @@
       "source": {
         "name": "OpenAI — News",
         "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-        "publishedDate": "2026-12-16"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "category": "models",
-      "headline": "Advancing frontier cyber defense with Gemini Titanium",
-      "source": {
-        "name": "Google DeepMind — Blog",
-        "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
         "publishedDate": "2026-12-16"
       },
       "traceToAnchors": []

@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T14:26:46.019Z",
+  "lastUpdated": "2026-12-29T22:59:42.676Z",
   "freshnessState": "fresh",
   "stories": [
     {
@@ -20,6 +20,17 @@
       "source": {
         "name": "Forbes — Innovation",
         "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/29/beyond-the-prompt-data-foundations-for-agents/",
+        "publishedDate": "2026-12-29"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://www.theverge.com/?p=1063402",
+      "category": "ai-lifecycle",
+      "headline": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "source": {
+        "name": "The Verge — Artificial Intelligence",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
         "publishedDate": "2026-12-29"
       },
       "traceToAnchors": []
@@ -647,17 +658,6 @@
       "source": {
         "name": "NVIDIA — Technical Blog",
         "url": "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/",
-        "publishedDate": "2026-12-17"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://developer.nvidia.com/blog/?p=126622",
-      "category": "ai-lifecycle",
-      "headline": "Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay",
-      "source": {
-        "name": "NVIDIA — Technical Blog",
-        "url": "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/",
         "publishedDate": "2026-12-17"
       },
       "traceToAnchors": []

@@ -1,7 +1,29 @@
 {
-  "lastUpdated": "2026-12-29T01:26:05.043Z",
+  "lastUpdated": "2026-12-29T14:26:46.019Z",
   "freshnessState": "fresh",
   "stories": [
+    {
+      "id": "https://www.theverge.com/?p=1063167",
+      "category": "models",
+      "headline": "Anthropic removes Claude feature that silently scanned your devices",
+      "source": {
+        "name": "The Verge — Artificial Intelligence",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+        "publishedDate": "2026-12-29"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "content_6b32b655024c99852f055be0",
+      "category": "research",
+      "headline": "Beyond The Prompt: Data Foundations For Agents",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/29/beyond-the-prompt-data-foundations-for-agents/",
+        "publishedDate": "2026-12-29"
+      },
+      "traceToAnchors": []
+    },
     {
       "id": "https://www.theverge.com/?p=1062867",
       "category": "safety-governance",
@@ -637,28 +659,6 @@
         "name": "NVIDIA — Technical Blog",
         "url": "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/",
         "publishedDate": "2026-12-17"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-      "category": "models",
-      "headline": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-      "source": {
-        "name": "Hugging Face — Blog",
-        "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-        "publishedDate": "2026-12-17"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "content_6b2175aa1839dbe274e2bf7a",
-      "category": "research",
-      "headline": "CES 2027: Why AI’s Next Big Test Is The Real World",
-      "source": {
-        "name": "Forbes — Innovation",
-        "url": "https://www.forbes.com/sites/bernardmarr/2026/12/16/ces-2027-why-ais-next-big-test-is-the-real-world/",
-        "publishedDate": "2026-12-16"
       },
       "traceToAnchors": []
     }

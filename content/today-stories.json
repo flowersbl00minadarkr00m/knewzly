@@ -1,7 +1,40 @@
 {
-  "lastUpdated": "2026-12-30T13:34:21.311Z",
+  "lastUpdated": "2026-12-30T23:12:38.303Z",
   "freshnessState": "fresh",
   "stories": [
+    {
+      "id": "https://www.theverge.com/?p=1063534",
+      "category": "models",
+      "headline": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "source": {
+        "name": "The Verge — Artificial Intelligence",
+        "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+        "publishedDate": "2026-12-30"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "content_6b3536ed85810c3f286d631c",
+      "category": "models",
+      "headline": "7 Actions To Take Before Handing Over More Control To AI Agents",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/sites/joemckendrick/2026/12/30/7-actions-to-take-before-handing-over-more-control-to-ai-agents/",
+        "publishedDate": "2026-12-30"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "content_6b3554fc85810c3f286d6331",
+      "category": "safety-governance",
+      "headline": "Five AI Label Risks Brands Using Micro-Influencers Face In 2027",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/sites/legalentertainment/2026/12/30/five-ai-label-risks-brands-using-micro-influencers-face-in-2027/",
+        "publishedDate": "2026-12-30"
+      },
+      "traceToAnchors": []
+    },
     {
       "id": "https://www.theverge.com/?p=1063167",
       "category": "models",
@@ -625,39 +658,6 @@
       "source": {
         "name": "Wired — Artificial Intelligence",
         "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
-        "publishedDate": "2026-12-17"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "6b22b96ae20a9640c295783a",
-      "category": "models",
-      "headline": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
-      "source": {
-        "name": "Wired — Artificial Intelligence",
-        "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-        "publishedDate": "2026-12-17"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://tldr.tech/ai/2026-12-17",
-      "category": "models",
-      "headline": "Gemini Titanium 🔐, Muse Video 2 🎬, Jev 1.16 💡",
-      "source": {
-        "name": "TLDR AI",
-        "url": "https://tldr.tech/ai/2026-12-17",
-        "publishedDate": "2026-12-17"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://developer.nvidia.com/blog/?p=126512",
-      "category": "ai-lifecycle",
-      "headline": "Ground Agents in Business Context with NVIDIA Auto-Ontology",
-      "source": {
-        "name": "NVIDIA — Technical Blog",
-        "url": "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/",
         "publishedDate": "2026-12-17"
       },
       "traceToAnchors": []

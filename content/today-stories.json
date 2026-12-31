@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T13:48:21.022Z",
+  "lastUpdated": "2026-12-31T23:04:21.447Z",
   "freshnessState": "fresh",
   "stories": [
     {
@@ -9,6 +9,17 @@
       "source": {
         "name": "The Neuron",
         "url": "https://www.theneurondaily.com/p/did-claude-teach-grok-to-code-here-s-what-musk-says",
+        "publishedDate": "2026-12-31"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "https://tldr.tech/ai/2026-12-31",
+      "category": "models",
+      "headline": "Grok 5 beta 🤖, Anthropic prioritizes security 🔒, Qwen-Image-3.5 🎨",
+      "source": {
+        "name": "TLDR AI",
+        "url": "https://tldr.tech/ai/2026-12-31",
         "publishedDate": "2026-12-31"
       },
       "traceToAnchors": []
@@ -647,17 +658,6 @@
       "source": {
         "name": "The Verge — Artificial Intelligence",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-        "publishedDate": "2026-12-17"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://www.theverge.com/?p=1057751",
-      "category": "research",
-      "headline": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-      "source": {
-        "name": "The Verge — Artificial Intelligence",
-        "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
         "publishedDate": "2026-12-17"
       },
       "traceToAnchors": []

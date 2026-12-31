@@ -1,7 +1,18 @@
 {
-  "lastUpdated": "2026-12-31T04:47:46.475Z",
+  "lastUpdated": "2026-12-31T13:48:21.022Z",
   "freshnessState": "fresh",
   "stories": [
+    {
+      "id": "https://www.theneurondaily.com/p/did-claude-teach-grok-to-code-here-s-what-musk-says",
+      "category": "models",
+      "headline": "😺 Did Claude teach Grok to code? Here’s what Musk says",
+      "source": {
+        "name": "The Neuron",
+        "url": "https://www.theneurondaily.com/p/did-claude-teach-grok-to-code-here-s-what-musk-says",
+        "publishedDate": "2026-12-31"
+      },
+      "traceToAnchors": []
+    },
     {
       "id": "https://www.theverge.com/?p=1063534",
       "category": "models",
@@ -647,17 +658,6 @@
       "source": {
         "name": "The Verge — Artificial Intelligence",
         "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-        "publishedDate": "2026-12-17"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "6b23f11c2046b3c966f62de3",
-      "category": "models",
-      "headline": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
-      "source": {
-        "name": "Wired — Artificial Intelligence",
-        "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
         "publishedDate": "2026-12-17"
       },
       "traceToAnchors": []

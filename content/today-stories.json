@@ -1,7 +1,40 @@
 {
-  "lastUpdated": "2027-01-01T05:03:26.077Z",
+  "lastUpdated": "2027-01-01T23:10:55.043Z",
   "freshnessState": "fresh",
   "stories": [
+    {
+      "id": "content_6b37f6bcab6adc994c2a14ea",
+      "category": "models",
+      "headline": "What To Watch This Weekend: New Shows And Movies To Stream On Netflix, Hulu, Prime Video, Apple TV And More",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/sites/erikkain/2027/01/01/what-to-watch-this-weekend-new-shows-and-movies-to-stream-on-netflix-hulu-prime-video-apple-tv-and-more/",
+        "publishedDate": "2027-01-01"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "content_6b37e3fb4438043022458cb1",
+      "category": "models",
+      "headline": "Is Your Customer Service Team Ready To Talk To My AI Agent?",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/sites/ashishbhatia/2027/01/01/is-your-customer-service-team-ready-to-talk-to-my-ai-agent/",
+        "publishedDate": "2027-01-01"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "content_6b37f6e2024c99852f055d20",
+      "category": "research",
+      "headline": "Everything Coming To Netflix In January 2027 — All The New Movies, TV Shows And More",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/sites/erikkain/2027/01/01/everything-coming-to-netflix-january-2027/",
+        "publishedDate": "2027-01-01"
+      },
+      "traceToAnchors": []
+    },
     {
       "id": "https://www.theneurondaily.com/p/did-claude-teach-grok-to-code-here-s-what-musk-says",
       "category": "models",
@@ -626,39 +659,6 @@
         "name": "Forbes — Innovation",
         "url": "https://www.forbes.com/sites/delltechnologies/2026/12/18/why-researchers-are-bringing-agentic-ai-to-the-deskside/",
         "publishedDate": "2026-12-18"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://www.theneurondaily.com/p/google-s-cyber-ai-found-100-zero-days-in-48-hours",
-      "category": "models",
-      "headline": "🐱 Google's cyber AI found 100+ zero-days in 48 hours",
-      "source": {
-        "name": "The Neuron",
-        "url": "https://www.theneurondaily.com/p/google-s-cyber-ai-found-100-zero-days-in-48-hours",
-        "publishedDate": "2026-12-17"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "content_6b23c2f1ddd27c1483134807",
-      "category": "research",
-      "headline": "Beyond Buffett’s Fortune: What Comes Next For Private Wealth?",
-      "source": {
-        "name": "Forbes — Innovation",
-        "url": "https://www.forbes.com/sites/ninaseega/2026/12/17/beyond-buffetts-fortune-what-comes-next-for-private-wealth/",
-        "publishedDate": "2026-12-17"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://www.theverge.com/?p=1058421",
-      "category": "safety-governance",
-      "headline": "You can use Claude to dictate text in other apps and websites now",
-      "source": {
-        "name": "The Verge — Artificial Intelligence",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-        "publishedDate": "2026-12-17"
       },
       "traceToAnchors": []
     }

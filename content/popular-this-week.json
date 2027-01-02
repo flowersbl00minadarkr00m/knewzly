@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "methodologyVersion": "weekly-momentum-v1",
-  "windowStart": "2026-12-26T04:37:25.105Z",
-  "windowEnd": "2027-01-02T04:37:25.105Z",
-  "lastAttemptedAt": "2027-01-02T04:37:25.105Z",
-  "lastSuccessfulAt": "2027-01-02T04:37:25.105Z",
+  "windowStart": "2026-12-26T12:55:36.703Z",
+  "windowEnd": "2027-01-02T12:55:36.703Z",
+  "lastAttemptedAt": "2027-01-02T12:55:36.703Z",
+  "lastSuccessfulAt": "2027-01-02T12:55:36.703Z",
   "status": "partial",
   "providers": {
     "gdelt": {
@@ -12,8 +12,8 @@
     },
     "hackerNews": {
       "status": "ok",
-      "sampledAt": "2027-01-02T04:37:25.105Z",
-      "itemCount": 200
+      "sampledAt": "2027-01-02T12:55:36.703Z",
+      "itemCount": 199
     },
     "bluesky": {
       "status": "not_configured"
@@ -28,7 +28,7 @@
       ],
       "category": "models",
       "publishedAt": "2027-01-01T00:00:00.000Z",
-      "momentumScore": 0.39965623159003827,
+      "momentumScore": 0.3855351063065915,
       "signals": {
         "coverage": {
           "state": "observed",
@@ -43,7 +43,7 @@
         },
         "recency": {
           "state": "observed",
-          "ageHours": 28.623640277777778
+          "ageHours": 36.92686194444445
         },
         "bluesky": {
           "state": "not_configured"
@@ -58,7 +58,7 @@
       ],
       "category": "models",
       "publishedAt": "2027-01-01T00:00:00.000Z",
-      "momentumScore": 0.39965623159003827,
+      "momentumScore": 0.3855351063065915,
       "signals": {
         "coverage": {
           "state": "observed",
@@ -73,7 +73,7 @@
         },
         "recency": {
           "state": "observed",
-          "ageHours": 28.623640277777778
+          "ageHours": 36.92686194444445
         },
         "bluesky": {
           "state": "not_configured"
@@ -88,7 +88,7 @@
       ],
       "category": "models",
       "publishedAt": "2027-01-01T00:00:00.000Z",
-      "momentumScore": 0.39965623159003827,
+      "momentumScore": 0.3855351063065915,
       "signals": {
         "coverage": {
           "state": "observed",
@@ -103,7 +103,7 @@
         },
         "recency": {
           "state": "observed",
-          "ageHours": 28.623640277777778
+          "ageHours": 36.92686194444445
         },
         "bluesky": {
           "state": "not_configured"
@@ -118,7 +118,7 @@
       ],
       "category": "research",
       "publishedAt": "2027-01-01T00:00:00.000Z",
-      "momentumScore": 0.39965623159003827,
+      "momentumScore": 0.3855351063065915,
       "signals": {
         "coverage": {
           "state": "observed",
@@ -133,7 +133,7 @@
         },
         "recency": {
           "state": "observed",
-          "ageHours": 28.623640277777778
+          "ageHours": 36.92686194444445
         },
         "bluesky": {
           "state": "not_configured"
@@ -148,7 +148,7 @@
       ],
       "category": "models",
       "publishedAt": "2027-01-01T00:00:00.000Z",
-      "momentumScore": 0.39965623159003827,
+      "momentumScore": 0.3855351063065915,
       "signals": {
         "coverage": {
           "state": "observed",
@@ -163,7 +163,7 @@
         },
         "recency": {
           "state": "observed",
-          "ageHours": 28.623640277777778
+          "ageHours": 36.92686194444445
         },
         "bluesky": {
           "state": "not_configured"
@@ -178,7 +178,7 @@
       ],
       "category": "safety-governance",
       "publishedAt": "2026-12-30T00:00:00.000Z",
-      "momentumScore": 0.31802357852881374,
+      "momentumScore": 0.3039024532453671,
       "signals": {
         "coverage": {
           "state": "observed",
@@ -193,7 +193,7 @@
         },
         "recency": {
           "state": "observed",
-          "ageHours": 76.62364027777778
+          "ageHours": 84.92686194444444
         },
         "bluesky": {
           "state": "not_configured"
@@ -208,7 +208,7 @@
       ],
       "category": "research",
       "publishedAt": "2026-12-29T00:00:00.000Z",
-      "momentumScore": 0.2772072519982015,
+      "momentumScore": 0.2630861267147548,
       "signals": {
         "coverage": {
           "state": "observed",
@@ -223,7 +223,7 @@
         },
         "recency": {
           "state": "observed",
-          "ageHours": 100.62364027777778
+          "ageHours": 108.92686194444444
         },
         "bluesky": {
           "state": "not_configured"
@@ -238,7 +238,7 @@
       ],
       "category": "ai-lifecycle",
       "publishedAt": "2026-12-29T00:00:00.000Z",
-      "momentumScore": 0.2772072519982015,
+      "momentumScore": 0.2630861267147548,
       "signals": {
         "coverage": {
           "state": "observed",
@@ -253,7 +253,7 @@
         },
         "recency": {
           "state": "observed",
-          "ageHours": 100.62364027777778
+          "ageHours": 108.92686194444444
         },
         "bluesky": {
           "state": "not_configured"
@@ -268,7 +268,7 @@
       ],
       "category": "research",
       "publishedAt": "2026-12-28T00:00:00.000Z",
-      "momentumScore": 0.23639092546758925,
+      "momentumScore": 0.22226980018414255,
       "signals": {
         "coverage": {
           "state": "observed",
@@ -283,7 +283,7 @@
         },
         "recency": {
           "state": "observed",
-          "ageHours": 124.62364027777778
+          "ageHours": 132.92686194444445
         },
         "bluesky": {
           "state": "not_configured"
@@ -298,7 +298,7 @@
       ],
       "category": "safety-governance",
       "publishedAt": "2026-12-28T00:00:00.000Z",
-      "momentumScore": 0.23639092546758925,
+      "momentumScore": 0.22226980018414255,
       "signals": {
         "coverage": {
           "state": "observed",
@@ -313,7 +313,7 @@
         },
         "recency": {
           "state": "observed",
-          "ageHours": 124.62364027777778
+          "ageHours": 132.92686194444445
         },
         "bluesky": {
           "state": "not_configured"
@@ -328,7 +328,7 @@
       ],
       "category": "research",
       "publishedAt": "2026-12-27T00:00:00.000Z",
-      "momentumScore": 0.19557459893697698,
+      "momentumScore": 0.1814534736535303,
       "signals": {
         "coverage": {
           "state": "observed",
@@ -343,7 +343,7 @@
         },
         "recency": {
           "state": "observed",
-          "ageHours": 148.62364027777778
+          "ageHours": 156.92686194444445
         },
         "bluesky": {
           "state": "not_configured"

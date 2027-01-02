@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T23:10:55.043Z",
+  "lastUpdated": "2027-01-02T04:37:24.994Z",
   "freshnessState": "fresh",
   "stories": [
     {
@@ -31,6 +31,28 @@
       "source": {
         "name": "Forbes — Innovation",
         "url": "https://www.forbes.com/sites/erikkain/2027/01/01/everything-coming-to-netflix-january-2027/",
+        "publishedDate": "2027-01-01"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "content_6b3836d58484581c8afb6042",
+      "category": "models",
+      "headline": "Anthropic Hides Device Scanner In Claude Desktop",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/sites/johnwerner/2027/01/01/anthropic-hides-device-scanner-in-claude-desktop/",
+        "publishedDate": "2027-01-01"
+      },
+      "traceToAnchors": []
+    },
+    {
+      "id": "content_6b369e71024c99852f055cdf",
+      "category": "models",
+      "headline": "Android Circuit: Galaxy S27 Ultra Leaks, Firefox Browser’s Success, Google Removes Gemini AI Features",
+      "source": {
+        "name": "Forbes — Innovation",
+        "url": "https://www.forbes.com/sites/ewanspence/2026/12/31/android-news-headlines-galaxy-s27-ultra-galaxy-buds3pro-buds4pro-nothing-4c-gemini-mozilla/",
         "publishedDate": "2027-01-01"
       },
       "traceToAnchors": []
@@ -636,28 +658,6 @@
       "source": {
         "name": "Forbes — Innovation",
         "url": "https://www.forbes.com/sites/paultassi/2026/12/18/heres-2000-words-on-how-ai-could-make-gta-6-from-epics-coo/",
-        "publishedDate": "2026-12-18"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "category": "models",
-      "headline": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "source": {
-        "name": "Hugging Face — Blog",
-        "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-        "publishedDate": "2026-12-18"
-      },
-      "traceToAnchors": []
-    },
-    {
-      "id": "content_6b254eac22261a19d8892c17",
-      "category": "ai-lifecycle",
-      "headline": "Why Researchers Are Bringing Agentic AI To The Deskside",
-      "source": {
-        "name": "Forbes — Innovation",
-        "url": "https://www.forbes.com/sites/delltechnologies/2026/12/18/why-researchers-are-bringing-agentic-ai-to-the-deskside/",
         "publishedDate": "2026-12-18"
       },
       "traceToAnchors": []
